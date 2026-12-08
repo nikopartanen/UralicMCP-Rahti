@@ -6,8 +6,8 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends nginx \
     && rm -rf /var/lib/apt/lists/*
 
-RUN pip install --no-cache-dir "mcp<2" hfst
-RUN pip install --no-cache-dir "mcp<2" uralicNLP
+RUN pip install --no-cache-dir hfst
+RUN pip install --no-cache-dir "uralicNLP>=2.2.1"
 RUN python -m uralicNLP.download --languages kpv koi sms smn sme sjd liv vro lut slh apu pad myv mdf fin dictionary
 
 COPY index.html /app/static/index.html
