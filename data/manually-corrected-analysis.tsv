@@ -1,0 +1,930 @@
+sent	pos	tok	token	n_readings	reading_no	lemma	tags	reading	note	misc	kv	en
+1	1	1	Тайӧ	1	1	тайӧ	Pron+Dem+Sg+Nom	тайӧ+Pron+Dem+Sg+Nom			Тайӧ йӧзыс интереснӧйӧсь асьныс аснаныс, и ме надейтча коркӧ некымынъясӧс представитны аслам лыддьысьысьяслы.	They are interesting in their own way, and I hope one day to introduce some of them to my readers.
+1	2	2	йӧзыс	1	1	йӧз	N+Sg+Nom+PxSg3	йӧз+N+Sg+Nom+PxSg3				
+1	3	3	интереснӧйӧсь	1	1	интереснӧй	A+Cop+Pl	интереснӧй+A+Cop+Pl				
+1	4	4	асьныс	1	1	ас	Pron+Refl+Pl3+Nom	ас+Pron+Refl+Pl3+Nom				
+1	5	5	аснаныс	1	1	ас	Pron+Refl+Pl3+Ins	ас+Pron+Refl+Pl3+Ins		SpaceAfter=No		
+1	6		,	1	1	,	PUNCT	,+PUNCT				
+1	7	6	и	3	1	и	CC	и+CC	correct			
+1	7	6	и	3	2	и	N+ABBR	и+N+ABBR				
+1	7	6	и	3	3	и	Pcle	и+Pcle				
+1	8	7	ме	1	1	ме	Pron+Pers+Sg1+Nom	ме+Pron+Pers+Sg1+Nom				
+1	9	8	надейтча	2	1	надейтчыны	V+Refl+Ind+Fut+Sg1	надейтчыны+V+Refl+Ind+Fut+Sg1				
+1	9	8	надейтча	2	2	надейтчыны	V+Refl+Ind+Prs+Sg1	надейтчыны+V+Refl+Ind+Prs+Sg1	correct			
+1	10	9	коркӧ	2	1	коркӧ	Adv	коркӧ+Adv	correct			
+1	10	9	коркӧ	2	2	коркӧ	Adv+Indef+Der/kw	коркӧ+Adv+Indef+Der/kw				
+1	11	10	некымынъясӧс	4	1	некымын	A+Pl+Acc	некымын+A+Pl+Acc	correct			
+1	11	10	некымынъясӧс	4	2	некымын	A+Pl+Acc+PxSg1	некымын+A+Pl+Acc+PxSg1				
+1	11	10	некымынъясӧс	4	3	некымын	Adv+Neg+Pl+Acc+PxSg1	некымын+Adv+Neg+Pl+Acc+PxSg1				
+1	11	10	некымынъясӧс	4	4	некымын	Adv+Qnt+Pl+Acc+PxSg1	некымын+Adv+Qnt+Pl+Acc+PxSg1				
+1	12	11	представитны	2	1	представитны	V+TV+ConNeg+Pl3	представитны+V+TV+ConNeg+Pl3				
+1	12	11	представитны	2	2	представитны	V+TV+Inf	представитны+V+TV+Inf	correct			
+1	13	12	аслам	1	1	ас	Pron+Poss+Sg1	ас+Pron+Poss+Sg1				
+1	14	13	лыддьысьысьяслы	1	1	лыддьысьны	V+Refl+Der+Der/NomAg+N+Pl+Dat	лыддьысьны+V+Refl+Der+Der/NomAg+N+Pl+Dat		SpaceAfter=No		
+1	15		.	1	1	.	PUNCT	.+PUNCT				
+2	1		—	1	1	—	PUNCT	—+PUNCT			— Вот тіянлы письмӧ, — шуис Елена, сыкӧд здоровайтчигмоз.	“Here’s a letter for you,” said Helen, shaking hands.
+2	2	1	Вот	4	1	вот	Adv+Parenthetic	вот+Adv+Parenthetic	correct			
+2	2	1	Вот	4	2	вот	N+Sg+Nom	вот+N+Sg+Nom				
+2	2	1	Вот	4	3	вотны	V+TV+ConNeg	вотны+V+TV+ConNeg				
+2	2	1	Вот	4	4	вотны	V+TV+Imprt+Sg2	вотны+V+TV+Imprt+Sg2				
+2	3	2	тіянлы	1	1	тэ	Pron+Pers+Pl2+Dat	тэ+Pron+Pers+Pl2+Dat				
+2	4	3	письмӧ	1	1	письмӧ	N+Sg+Nom	письмӧ+N+Sg+Nom		SpaceAfter=No		
+2	5		,	1	1	,	PUNCT	,+PUNCT				
+2	6		—	1	1	—	PUNCT	—+PUNCT				
+2	7	4	шуис	1	1	шуны	V+TV+Ind+Prt1+Sg3	шуны+V+TV+Ind+Prt1+Sg3				
+2	8	5	Елена	4	1	Елен	N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Prp	Елен+N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Prp		SpaceAfter=No		
+2	8	5	Елена	4	2	Елен	N+Prop+Sem/Fem+Sg+Prp	Елен+N+Prop+Sem/Fem+Sg+Prp		SpaceAfter=No		
+2	8	5	Елена	4	3	Елена	N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom	Елена+N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+2	8	5	Елена	4	4	Елена	N+Prop+Sem/Fem+Sg+Nom	Елена+N+Prop+Sem/Fem+Sg+Nom	correct	SpaceAfter=No		
+2	9		,	1	1	,	PUNCT	,+PUNCT				
+2	10	6	сыкӧд	1	1	сійӧ	Pron+Pers+Sg3+Com	сійӧ+Pron+Pers+Sg3+Com				
+2	11	7	здоровайтчигмоз	2	1	здоровайтны	V+IV+Der/chy+IV+Der+Der/IgMoz+Ger	здоровайтны+V+IV+Der/chy+IV+Der+Der/IgMoz+Ger		SpaceAfter=No		
+2	11	7	здоровайтчигмоз	2	2	здоровайтчыны	V+Refl+Der+Der/IgMoz+Ger	здоровайтчыны+V+Refl+Der+Der/IgMoz+Ger	correct	SpaceAfter=No		
+2	12		.	1	1	.	PUNCT	.+PUNCT				
+3	1	1	Тайӧ	1	1	тайӧ	Pron+Dem+Sg+Nom	тайӧ+Pron+Dem+Sg+Nom			Тайӧ вӧлі том морт, ар кызь квайта либӧ кызь сизима, серьёзнӧй, бур чужӧма да правильнӧй чертаяса.	He was a young man, of six or seven-and-twenty, with an earnest good-natured face, rather regular and firmly cut.
+3	2	2	вӧлі	3	1	вӧвны	V+IV+Ind+Prt1+Err/Dial+Sg3	вӧвны+V+IV+Ind+Prt1+Err/Dial+Sg3				
+3	2	2	вӧлі	3	2	вӧвны	V+IV+Ind+Prt1+Sg1	вӧвны+V+IV+Ind+Prt1+Sg1				
+3	2	2	вӧлі	3	3	вӧвны	V+IV+Ind+Prt1+Sg3	вӧвны+V+IV+Ind+Prt1+Sg3	correct			
+3	3	3	том	3	1	Том	N+Prop+Sem/Plc+Sg+Err/Orth-downcased-prop+Nom	Том+N+Prop+Sem/Plc+Sg+Err/Orth-downcased-prop+Nom				
+3	3	3	том	3	2	том	A+Sg+Nom	том+A+Sg+Nom	correct			
+3	3	3	том	3	3	том	N+Sg+Nom	том+N+Sg+Nom				
+3	4	4	морт	1	1	морт	N+Sg+Nom	морт+N+Sg+Nom		SpaceAfter=No		
+3	5		,	1	1	,	PUNCT	,+PUNCT				
+3	6	5	ар	1	1	ар	N+Sg+Nom	ар+N+Sg+Nom				
+3	7	6	кызь	1	1	кызь	Num+Card+Sg+Nom	кызь+Num+Card+Sg+Nom				
+3	8	7	квайта	1	1	квайта	N+Sg+Nom	квайта+N+Sg+Nom				
+3	9	8	либӧ	2	1	либӧ	Adv	либӧ+Adv				
+3	9	8	либӧ	2	2	либӧ	CC	либӧ+CC	correct			
+3	10	9	кызь	1	1	кызь	Num+Card+Sg+Nom	кызь+Num+Card+Sg+Nom				
+3	11	10	сизима	1	1	сизима	N+Sg+Nom	сизима+N+Sg+Nom		SpaceAfter=No		
+3	12		,	1	1	,	PUNCT	,+PUNCT				
+3	13	11	серьёзнӧй	1	1	серьёзнӧй	A+Sg+Nom	серьёзнӧй+A+Sg+Nom		SpaceAfter=No		
+3	14		,	1	1	,	PUNCT	,+PUNCT				
+3	15	12	бур	2	1	бур	A+Sg+Nom	бур+A+Sg+Nom	correct			
+3	15	12	бур	2	2	бур	Adv	бур+Adv				
+3	16	13	чужӧма	6	1	чужны	V+IV+Der+Der/wm+Der/NomAct+N+Sg+Prp	чужны+V+IV+Der+Der/wm+Der/NomAct+N+Sg+Prp				
+3	16	13	чужӧма	6	2	чужны	V+IV+Der+Der/wm+PastPtc+N+Sg+Nom	чужны+V+IV+Der+Der/wm+PastPtc+N+Sg+Nom				
+3	16	13	чужӧма	6	3	чужны	V+IV+Ind+Prt2+Sg1	чужны+V+IV+Ind+Prt2+Sg1				
+3	16	13	чужӧма	6	4	чужны	V+IV+Ind+Prt2+Sg3	чужны+V+IV+Ind+Prt2+Sg3				
+3	16	13	чужӧма	6	5	чужӧм	N+Sg+Prp	чужӧм+N+Sg+Prp	correct			
+3	16	13	чужӧма	6	6	чужӧма	N+Sg+Nom	чужӧма+N+Sg+Nom				
+3	17	14	да	3	1	да	Adv+Parenthetic	да+Adv+Parenthetic				
+3	17	14	да	3	2	да	CC	да+CC	correct			
+3	17	14	да	3	3	да	CS	да+CS				
+3	18	15	правильнӧй	1	1	правильнӧй	A+Sg+Nom	правильнӧй+A+Sg+Nom				
+3	19	16	чертаяса	1	1	черта	N+Pl+Prp	черта+N+Pl+Prp		SpaceAfter=No		
+3	20		.	1	1	.	PUNCT	.+PUNCT				
+4	1	1	Нинӧмла	2	1	нинӧм	N+Sg+Cns	нинӧм+N+Sg+Cns			Нинӧмла весиг воштыны лыддьӧм вылӧ кадсӧ.	We needn’t waste our time in reading it.
+4	1	1	Нинӧмла	2	2	нинӧм	Pron+Neg+Sg+Cns	нинӧм+Pron+Neg+Sg+Cns	correct			
+4	2	2	весиг	1	1	весиг	Adv	весиг+Adv				
+4	3	3	воштыны	2	1	воштыны	V+TV+ConNeg+Pl3	воштыны+V+TV+ConNeg+Pl3				
+4	3	3	воштыны	2	2	воштыны	V+TV+Inf	воштыны+V+TV+Inf	correct			
+4	4	4	лыддьӧм	3	1	лыддьыны	V+TV+Der+Der/wm+Der/NomAct+N+Sg+Nom	лыддьыны+V+TV+Der+Der/wm+Der/NomAct+N+Sg+Nom				
+4	4	4	лыддьӧм	3	2	лыддьыны	V+TV+Der+Der/wm+PastPtc	лыддьыны+V+TV+Der+Der/wm+PastPtc				
+4	4	4	лыддьӧм	3	3	лыддьӧм	N+Sg+Nom	лыддьӧм+N+Sg+Nom	correct			
+4	5	5	вылӧ	6	1	выв	N+Relat+Err/Orth-l-retention+Sg+Nom+PxSg1	выв+N+Relat+Err/Orth-l-retention+Sg+Nom+PxSg1				
+4	5	5	вылӧ	6	2	выв	N+Relat+Sg+Err/Orth-l-retention+Nom+PxSg1	выв+N+Relat+Sg+Err/Orth-l-retention+Nom+PxSg1				
+4	5	5	вылӧ	6	3	выв	N+Relat+Sg+Ill	выв+N+Relat+Sg+Ill				
+4	5	5	вылӧ	6	4	вывны	V+IV+Ind+Prs+Sg3	вывны+V+IV+Ind+Prs+Sg3				
+4	5	5	вылӧ	6	5	вылӧ	Adv+Ill	вылӧ+Adv+Ill				
+4	5	5	вылӧ	6	6	вылӧ	Po+Sg+Ill	вылӧ+Po+Sg+Ill	correct			
+4	6	6	кадсӧ	4	1	кад	Hom1+N+Sg+Acc+PxSg3	кад+Hom1+N+Sg+Acc+PxSg3	correct	SpaceAfter=No		
+4	6	6	кадсӧ	4	2	кад	Hom1+N+Sg+Nom+Clt/soe	кад+Hom1+N+Sg+Nom+Clt/soe		SpaceAfter=No		
+4	6	6	кадсӧ	4	3	кад	Hom2+N+Sg+Acc+PxSg3	кад+Hom2+N+Sg+Acc+PxSg3		SpaceAfter=No		
+4	6	6	кадсӧ	4	4	кад	Hom2+N+Sg+Nom+Clt/soe	кад+Hom2+N+Sg+Nom+Clt/soe		SpaceAfter=No		
+4	7		.	1	1	.	PUNCT	.+PUNCT				
+5	1	1	Но	3	1	но	Adv	но+Adv			Но кӧть кыдз, лыддьыны абу дыр.	It won’t take long to read anyhow.
+5	1	1	Но	3	2	но	CC	но+CC	correct			
+5	1	1	Но	3	3	но	Interj	но+Interj				
+5	2	2	кӧть	1	1	кӧть	CS	кӧть+CS				
+5	3	3	кыдз	4	1	кыдз	Adv+Manner+Interr	кыдз+Adv+Manner+Interr		SpaceAfter=No		
+5	3	3	кыдз	4	2	кыдз	Adv+Manner+Rel	кыдз+Adv+Manner+Rel	correct	SpaceAfter=No		
+5	3	3	кыдз	4	3	кыдз	N+Sg+Nom	кыдз+N+Sg+Nom		SpaceAfter=No		
+5	3	3	кыдз	4	4	кыдз	v1+Adv	кыдз+v1+Adv		SpaceAfter=No		
+5	4		,	1	1	,	PUNCT	,+PUNCT				
+5	5	4	лыддьыны	2	1	лыддьыны	V+TV+ConNeg+Pl3	лыддьыны+V+TV+ConNeg+Pl3				
+5	5	4	лыддьыны	2	2	лыддьыны	V+TV+Inf	лыддьыны+V+TV+Inf	correct			
+5	6	5	абу	2	1	абу	N+Sg+Nom	абу+N+Sg+Nom				
+5	6	5	абу	2	2	абу	Pcle+Aux+Neg	абу+Pcle+Aux+Neg	correct			
+5	7	6	дыр	3	1	дыр	A+Sg+Nom	дыр+A+Sg+Nom		SpaceAfter=No		
+5	7	6	дыр	3	2	дыр	Adv	дыр+Adv	correct	SpaceAfter=No		
+5	7	6	дыр	3	3	дыр	N+Sg+Nom	дыр+N+Sg+Nom		SpaceAfter=No		
+5	8		.	1	1	.	PUNCT	.+PUNCT				
+6	1	1	Патетическӧй	1	1	патетическӧй	A+Sg+Nom	патетическӧй+A+Sg+Nom			Патетическӧй излияниесӧ вӧлі торкӧма Елена, либӧ Лена кыдзи сійӧс нимтывліс Андрей, гажа серамӧн.	The pathetic passage was interrupted by a merry laugh from Helen,—or Lena, as her friend called her.
+6	2	2	излияниесӧ	2	1	излияние	N+Sg+Acc+PxSg3	излияние+N+Sg+Acc+PxSg3	correct			
+6	2	2	излияниесӧ	2	2	излияние	N+Sg+Nom+Clt/soe	излияние+N+Sg+Nom+Clt/soe				
+6	3	3	вӧлі	3	1	вӧвны	V+IV+Ind+Prt1+Err/Dial+Sg3	вӧвны+V+IV+Ind+Prt1+Err/Dial+Sg3				
+6	3	3	вӧлі	3	2	вӧвны	V+IV+Ind+Prt1+Sg1	вӧвны+V+IV+Ind+Prt1+Sg1				
+6	3	3	вӧлі	3	3	вӧвны	V+IV+Ind+Prt1+Sg3	вӧвны+V+IV+Ind+Prt1+Sg3	correct			
+6	4	4	торкӧма	4	1	торкны	V+TV+Der+Der/wm+Der/NomAct+N+Sg+Prp	торкны+V+TV+Der+Der/wm+Der/NomAct+N+Sg+Prp				
+6	4	4	торкӧма	4	2	торкны	V+TV+Der+Der/wm+PastPtc+N+Sg+Nom	торкны+V+TV+Der+Der/wm+PastPtc+N+Sg+Nom				
+6	4	4	торкӧма	4	3	торкны	V+TV+Ind+Prt2+Sg1	торкны+V+TV+Ind+Prt2+Sg1				
+6	4	4	торкӧма	4	4	торкны	V+TV+Ind+Prt2+Sg3	торкны+V+TV+Ind+Prt2+Sg3	correct			
+6	5	5	Елена	4	1	Елен	N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Prp	Елен+N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Prp		SpaceAfter=No		
+6	5	5	Елена	4	2	Елен	N+Prop+Sem/Fem+Sg+Prp	Елен+N+Prop+Sem/Fem+Sg+Prp		SpaceAfter=No		
+6	5	5	Елена	4	3	Елена	N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom	Елена+N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+6	5	5	Елена	4	4	Елена	N+Prop+Sem/Fem+Sg+Nom	Елена+N+Prop+Sem/Fem+Sg+Nom	correct	SpaceAfter=No		
+6	6		,	1	1	,	PUNCT	,+PUNCT				
+6	7	6	либӧ	2	1	либӧ	Adv	либӧ+Adv				
+6	7	6	либӧ	2	2	либӧ	CC	либӧ+CC	correct			
+6	8	7	Лена	4	1	Лен	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Prp	Лен+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Prp				
+6	8	7	Лена	4	2	Лен	N+Prop+Sem/Sur+Sg+Prp	Лен+N+Prop+Sem/Sur+Sg+Prp				
+6	8	7	Лена	4	3	Лена	N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom	Лена+N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom				
+6	8	7	Лена	4	4	Лена	N+Prop+Sem/Fem+Sg+Nom	Лена+N+Prop+Sem/Fem+Sg+Nom	correct			
+6	9	8	кыдзи	3	1	кыдзи	Adv+Manner+Interr	кыдзи+Adv+Manner+Interr				
+6	9	8	кыдзи	3	2	кыдзи	Adv+Manner+Rel	кыдзи+Adv+Manner+Rel	correct			
+6	9	8	кыдзи	3	3	кыдзи	CS	кыдзи+CS				
+6	10	9	сійӧс	1	1	сійӧ	Pron+Pers+Sg3+Acc	сійӧ+Pron+Pers+Sg3+Acc				
+6	11	10	нимтывліс	3	1	нимтывлыны	V+IV+Ind+Prt1+Sg3	нимтывлыны+V+IV+Ind+Prt1+Sg3	correct			
+6	11	10	нимтывліс	3	2	нимтывны	V+IV+Der/l+IV+Ind+Prt1+Sg3	нимтывны+V+IV+Der/l+IV+Ind+Prt1+Sg3				
+6	11	10	нимтывліс	3	3	нимтыны	V+IV+Der/lyvly+IV+Ind+Prt1+Sg3	нимтыны+V+IV+Der/lyvly+IV+Ind+Prt1+Sg3				
+6	12	11	Андрей	4	1	Андрей	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom	Андрей+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+6	12	11	Андрей	4	2	Андрей	N+Prop+Sem/Mal+Sg+Nom	Андрей+N+Prop+Sem/Mal+Sg+Nom	correct	SpaceAfter=No		
+6	12	11	Андрей	4	3	Андрей	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom	Андрей+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+6	12	11	Андрей	4	4	Андрей	N+Prop+Sem/Sur+Sg+Nom	Андрей+N+Prop+Sem/Sur+Sg+Nom		SpaceAfter=No		
+6	13		,	1	1	,	PUNCT	,+PUNCT				
+6	14	12	гажа	2	1	гаж	N+Sg+Prp	гаж+N+Sg+Prp				
+6	14	12	гажа	2	2	гажа	A+Sg+Nom	гажа+A+Sg+Nom	correct			
+6	15	13	серамӧн	1	1	серам	N+Sg+Ins	серам+N+Sg+Ins		SpaceAfter=No		
+6	16		.	1	1	.	PUNCT	.+PUNCT				
+7	1		—	1	1	—	PUNCT	—+PUNCT			— Бур услуга, нинӧм шуны! — вочавидзис том морт.	“A friendly service, upon my word!” rejoined the young man.
+7	2	1	Бур	2	1	бур	A+Sg+Nom	бур+A+Sg+Nom	correct			
+7	2	1	Бур	2	2	бур	Adv	бур+Adv				
+7	3	2	услуга	1	1	услуга	N+Sg+Nom	услуга+N+Sg+Nom		SpaceAfter=No		
+7	4		,	1	1	,	PUNCT	,+PUNCT				
+7	5	3	нинӧм	3	1	нинӧм	Adv	нинӧм+Adv				
+7	5	3	нинӧм	3	2	нинӧм	N+Sg+Nom	нинӧм+N+Sg+Nom				
+7	5	3	нинӧм	3	3	нинӧм	Pron+Neg+Sg+Nom	нинӧм+Pron+Neg+Sg+Nom	correct			
+7	6	4	шуны	2	1	шуны	V+TV+ConNeg+Pl3	шуны+V+TV+ConNeg+Pl3		SpaceAfter=No		
+7	6	4	шуны	2	2	шуны	V+TV+Inf	шуны+V+TV+Inf	correct	SpaceAfter=No		
+7	7		!	1	1	!	PUNCT	!+PUNCT				
+7	8		—	1	1	—	PUNCT	—+PUNCT				
+7	9	5	вочавидзис	1	1	вочавидзны	V+IV+Ind+Prt1+Sg3	вочавидзны+V+IV+Ind+Prt1+Sg3				
+7	10	6	том	3	1	Том	N+Prop+Sem/Plc+Sg+Err/Orth-downcased-prop+Nom	Том+N+Prop+Sem/Plc+Sg+Err/Orth-downcased-prop+Nom				
+7	10	6	том	3	2	том	A+Sg+Nom	том+A+Sg+Nom	correct			
+7	10	6	том	3	3	том	N+Sg+Nom	том+N+Sg+Nom				
+7	11	7	морт	1	1	морт	N+Sg+Nom	морт+N+Sg+Nom		SpaceAfter=No		
+7	12		.	1	1	.	PUNCT	.+PUNCT				
+8	1	1	Сійӧ	1	1	сійӧ	Pron+Pers+Sg3+Nom	сійӧ+Pron+Pers+Sg3+Nom			Сійӧ пырысь-пыр жӧ вӧчис сылысь корӧмсӧ, да, кыкнаныс бумага листӧн вооружитчӧмӧн, найӧ зіля кутчысисны удж бердӧ.	This she did at once, and, armed each with a sheet of paper, they set themselves patiently to the task.
+8	2	2	пырысь-пыр	1	1	пырысь-пыр	Adv	пырысь-пыр+Adv				
+8	3	3	жӧ	1	1	жӧ	Adv+Parenthetic	жӧ+Adv+Parenthetic				
+8	4	4	вӧчис	1	1	вӧчны	V+TV+Ind+Prt1+Sg3	вӧчны+V+TV+Ind+Prt1+Sg3				
+8	5	5	сылысь	4	1	сыв	N+Sg+Ela	сыв+N+Sg+Ela				
+8	5	5	сылысь	4	2	сывны	V+IV+Der+Der/NomAg+N+Sg+Nom	сывны+V+IV+Der+Der/NomAg+N+Sg+Nom				
+8	5	5	сылысь	4	3	сывны	V+IV+Der+Der/ysj+ActPrsPtc	сывны+V+IV+Der+Der/ysj+ActPrsPtc				
+8	5	5	сылысь	4	4	сійӧ	Pron+Pers+Sg3+Abl	сійӧ+Pron+Pers+Sg3+Abl	correct			
+8	6	6	корӧмсӧ	8	1	корны	V+IV+Der+Der/wm+Der/NomAct+N+Sg+Acc+PxSg3	корны+V+IV+Der+Der/wm+Der/NomAct+N+Sg+Acc+PxSg3		SpaceAfter=No		
+8	6	6	корӧмсӧ	8	2	корны	V+IV+Der+Der/wm+Der/NomAct+N+Sg+Nom+Clt/soe	корны+V+IV+Der+Der/wm+Der/NomAct+N+Sg+Nom+Clt/soe		SpaceAfter=No		
+8	6	6	корӧмсӧ	8	3	корны	V+IV+Der+Der/wm+PastPtc+Clt/soe	корны+V+IV+Der+Der/wm+PastPtc+Clt/soe		SpaceAfter=No		
+8	6	6	корӧмсӧ	8	4	корны	V+TV+Der+Der/wm+Der/NomAct+N+Sg+Acc+PxSg3	корны+V+TV+Der+Der/wm+Der/NomAct+N+Sg+Acc+PxSg3		SpaceAfter=No		
+8	6	6	корӧмсӧ	8	5	корны	V+TV+Der+Der/wm+Der/NomAct+N+Sg+Nom+Clt/soe	корны+V+TV+Der+Der/wm+Der/NomAct+N+Sg+Nom+Clt/soe		SpaceAfter=No		
+8	6	6	корӧмсӧ	8	6	корны	V+TV+Der+Der/wm+PastPtc+Clt/soe	корны+V+TV+Der+Der/wm+PastPtc+Clt/soe		SpaceAfter=No		
+8	6	6	корӧмсӧ	8	7	корӧм	N+Sg+Acc+PxSg3	корӧм+N+Sg+Acc+PxSg3	correct	SpaceAfter=No		
+8	6	6	корӧмсӧ	8	8	корӧм	N+Sg+Nom+Clt/soe	корӧм+N+Sg+Nom+Clt/soe		SpaceAfter=No		
+8	7		,	1	1	,	PUNCT	,+PUNCT				
+8	8	7	да	3	1	да	Adv+Parenthetic	да+Adv+Parenthetic		SpaceAfter=No		
+8	8	7	да	3	2	да	CC	да+CC	correct	SpaceAfter=No		
+8	8	7	да	3	3	да	CS	да+CS		SpaceAfter=No		
+8	9		,	1	1	,	PUNCT	,+PUNCT				
+8	10	8	кыкнаныс	1	1	кыкнан	Pron+AssocColl+Sg+Nom+PxSg3	кыкнан+Pron+AssocColl+Sg+Nom+PxSg3				
+8	11	9	бумага	2	1	бумаг	N+Sg+Prp	бумаг+N+Sg+Prp				
+8	11	9	бумага	2	2	бумага	N+Sg+Nom	бумага+N+Sg+Nom	correct			
+8	12	10	листӧн	1	1	лист	N+Sg+Ins	лист+N+Sg+Ins				
+8	13	11	вооружитчӧмӧн	1	1	вооружитчыны	V+Refl+Der+Der/wm+Der/NomAct+N+Sg+Ins	вооружитчыны+V+Refl+Der+Der/wm+Der/NomAct+N+Sg+Ins		SpaceAfter=No		
+8	14		,	1	1	,	PUNCT	,+PUNCT				
+8	15	12	найӧ	1	1	сійӧ	Pron+Pers+Pl3+Nom	сійӧ+Pron+Pers+Pl3+Nom				
+8	16	13	зіля	8	1	зіль	A+Der+Der/a	зіль+A+Der+Der/a				
+8	16	13	зіля	8	2	зіль	A+Sg+Prp	зіль+A+Sg+Prp				
+8	16	13	зіля	8	3	зільны	V+IV+Ind+Fut+Sg1	зільны+V+IV+Ind+Fut+Sg1				
+8	16	13	зіля	8	4	зільны	V+IV+Ind+Prs+Sg1	зільны+V+IV+Ind+Prs+Sg1				
+8	16	13	зіля	8	5	зільны	V+TV+Ind+Fut+Sg1	зільны+V+TV+Ind+Fut+Sg1				
+8	16	13	зіля	8	6	зільны	V+TV+Ind+Prs+Sg1	зільны+V+TV+Ind+Prs+Sg1				
+8	16	13	зіля	8	7	зіля	Adv	зіля+Adv	correct			
+8	16	13	зіля	8	8	зіля	N+Sg+Nom	зіля+N+Sg+Nom				
+8	17	14	кутчысисны	2	1	кутчыны	V+IV+Der/sjy+IV+Ind+Prt1+Pl3	кутчыны+V+IV+Der/sjy+IV+Ind+Prt1+Pl3				
+8	17	14	кутчысисны	2	2	кутчысьны	V+Refl+Ind+Prt1+Pl3	кутчысьны+V+Refl+Ind+Prt1+Pl3	correct			
+8	18	15	удж	1	1	удж	N+Sg+Nom	удж+N+Sg+Nom				
+8	19	16	бердӧ	5	1	берд	N+Relat+Sg+Ill	берд+N+Relat+Sg+Ill		SpaceAfter=No		
+8	19	16	бердӧ	5	2	берд	N+Relat+Sg+Nom+PxSg1	берд+N+Relat+Sg+Nom+PxSg1		SpaceAfter=No		
+8	19	16	бердӧ	5	3	бердны	V+IV+Ind+Prs+Sg3	бердны+V+IV+Ind+Prs+Sg3		SpaceAfter=No		
+8	19	16	бердӧ	5	4	бердӧ	Adv+Ill	бердӧ+Adv+Ill		SpaceAfter=No		
+8	19	16	бердӧ	5	5	бердӧ	Po+Sg+Ill	бердӧ+Po+Sg+Ill	correct	SpaceAfter=No		
+8	20		.	1	1	.	PUNCT	.+PUNCT				
+9	1		—	1	1	—	PUNCT	—+PUNCT			— Мыйкӧ лоӧма Борискӧд, ме таын уверен! — горӧдіс сійӧ.	“Something bad has happened to Boris, I am certain !” he exclaimed.
+9	2	1	Мыйкӧ	2	1	мыйкӧ	N+Sg+Nom	мыйкӧ+N+Sg+Nom				
+9	2	1	Мыйкӧ	2	2	мыйкӧ	Pron+Indef+Indef+Sg+Nom+Der/kw	мыйкӧ+Pron+Indef+Indef+Sg+Nom+Der/kw	correct			
+9	3	2	лоӧма	6	1	лоны	V+IV+Der+Der/wm+Der/NomAct+N+Sg+Prp	лоны+V+IV+Der+Der/wm+Der/NomAct+N+Sg+Prp				
+9	3	2	лоӧма	6	2	лоны	V+IV+Der+Der/wm+PastPtc+N+Sg+Nom	лоны+V+IV+Der+Der/wm+PastPtc+N+Sg+Nom				
+9	3	2	лоӧма	6	3	лоны	V+IV+Ind+Prt2+Sg1	лоны+V+IV+Ind+Prt2+Sg1				
+9	3	2	лоӧма	6	4	лоны	V+IV+Ind+Prt2+Sg3	лоны+V+IV+Ind+Prt2+Sg3	correct			
+9	3	2	лоӧма	6	5	лоӧм	N+Sg+Prp	лоӧм+N+Sg+Prp				
+9	3	2	лоӧма	6	6	лоӧма	N+Sg+Nom	лоӧма+N+Sg+Nom				
+9	4	3	Борискӧд	4	1	Борис	N+Prop+Sem/Mal+Sg+Com	Борис+N+Prop+Sem/Mal+Sg+Com	correct	SpaceAfter=No		
+9	4	3	Борискӧд	4	2	Борис	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Com	Борис+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Com		SpaceAfter=No		
+9	4	3	Борискӧд	4	3	Борис	N+Prop+Sem/Sur+Sg+Com	Борис+N+Prop+Sem/Sur+Sg+Com		SpaceAfter=No		
+9	4	3	Борискӧд	4	4	Борис	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Com	Борис+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Com		SpaceAfter=No		
+9	5		,	1	1	,	PUNCT	,+PUNCT				
+9	6	4	ме	1	1	ме	Pron+Pers+Sg1+Nom	ме+Pron+Pers+Sg1+Nom				
+9	7	5	таын	3	1	та	N+Sg+Ine	та+N+Sg+Ine				
+9	7	5	таын	3	2	тайӧ	Pron+Dem+Sg+Ine	тайӧ+Pron+Dem+Sg+Ine	correct			
+9	7	5	таын	3	3	тая	Pron+Dem+Sg+Ine+Err/Dial	тая+Pron+Dem+Sg+Ine+Err/Dial				
+9	8	6	уверен	1	1	уверен	A+Sg+Nom	уверен+A+Sg+Nom		SpaceAfter=No		
+9	9		!	1	1	!	PUNCT	!+PUNCT				
+9	10		—	1	1	—	PUNCT	—+PUNCT				
+9	11	7	горӧдіс	2	1	горӧдны	V+IV+Ind+Prt1+Sg3	горӧдны+V+IV+Ind+Prt1+Sg3	correct			
+9	11	7	горӧдіс	2	2	горӧдны	V+TV+Ind+Prt1+Sg3	горӧдны+V+TV+Ind+Prt1+Sg3				
+9	12	8	сійӧ	1	1	сійӧ	Pron+Pers+Sg3+Nom	сійӧ+Pron+Pers+Sg3+Nom		SpaceAfter=No		
+9	13		.	1	1	.	PUNCT	.+PUNCT				
+10	1	1	Найӧ	1	1	сійӧ	Pron+Pers+Pl3+Nom	сійӧ+Pron+Pers+Pl3+Nom			Найӧ видзӧдлісны мӧда-мӧд выланыс, дзикӧдз шӧйӧвошӧмаӧсь.	They looked at each other in blank consternation.
+10	2	2	видзӧдлісны	2	1	видзӧдлыны	V+TV+Ind+Prt1+Pl3	видзӧдлыны+V+TV+Ind+Prt1+Pl3	correct			
+10	2	2	видзӧдлісны	2	2	видзӧдны	V+IV+Der/l+IV+Ind+Prt1+Pl3	видзӧдны+V+IV+Der/l+IV+Ind+Prt1+Pl3				
+10	3	3	мӧда-мӧд	3	1	мӧда-мӧд	Pron+Recipr+Cmpl	мӧда-мӧд+Pron+Recipr+Cmpl	correct			
+10	3	3	мӧда-мӧд	3	2	мӧдны	V+IV+Ind+Fut+Sg1+Cmp/Serial+Cmp#мӧдны+V+IV+ConNeg	мӧдны+V+IV+Ind+Fut+Sg1+Cmp/Serial+Cmp#мӧдны+V+IV+ConNeg				
+10	3	3	мӧда-мӧд	3	3	мӧдны	V+IV+Ind+Prs+Sg1+Cmp/Serial+Cmp#мӧдны+V+IV+ConNeg	мӧдны+V+IV+Ind+Prs+Sg1+Cmp/Serial+Cmp#мӧдны+V+IV+ConNeg				
+10	4	4	выланыс	5	1	выв	N+Relat+Sg+Ill+PxPl3+So/CP	выв+N+Relat+Sg+Ill+PxPl3+So/CP		SpaceAfter=No		
+10	4	4	выланыс	5	2	выв	N+Relat+Sg+Ine+PxPl3+So/CP	выв+N+Relat+Sg+Ine+PxPl3+So/CP		SpaceAfter=No		
+10	4	4	выланыс	5	3	вывны	V+IV+Der+Der/An+PrsPrc+N+Sg+Nom+PxSg3	вывны+V+IV+Der+Der/An+PrsPrc+N+Sg+Nom+PxSg3		SpaceAfter=No		
+10	4	4	выланыс	5	4	вылын	Po+Sg+Ine+PxPl3	вылын+Po+Sg+Ine+PxPl3		SpaceAfter=No		
+10	4	4	выланыс	5	5	вылӧ	Po+Sg+Ill+PxPl3	вылӧ+Po+Sg+Ill+PxPl3	correct	SpaceAfter=No		
+10	5		,	1	1	,	PUNCT	,+PUNCT				
+10	6	5	дзикӧдз	1	1	дзикӧдз	Adv	дзикӧдз+Adv				
+10	7	6	шӧйӧвошӧмаӧсь	3	1	шӧйӧвошны	V+IV+Der+Der/wm+Der/NomAct+N+Sg+Prp+Cop+Pl	шӧйӧвошны+V+IV+Der+Der/wm+Der/NomAct+N+Sg+Prp+Cop+Pl		SpaceAfter=No		
+10	7	6	шӧйӧвошӧмаӧсь	3	2	шӧйӧвошны	V+IV+Ind+Prt2+Pl1	шӧйӧвошны+V+IV+Ind+Prt2+Pl1		SpaceAfter=No		
+10	7	6	шӧйӧвошӧмаӧсь	3	3	шӧйӧвошны	V+IV+Ind+Prt2+Pl3	шӧйӧвошны+V+IV+Ind+Prt2+Pl3	correct	SpaceAfter=No		
+10	8		.	1	1	.	PUNCT	.+PUNCT				
+11	1		«	1	1	«	PUNCT	«+PUNCT		SpaceAfter=No	«Зина, — водзӧ висьтавсис письмӧын, — муніс Дубравникӧ видлавны мусинсӧ да видзӧдлыны, оз-ӧ позь отсавны Борислы пышйыны».	Zina,” the letter informed them, “has gone to Dubravnik to survey the ground, and see what can be done towards the rescue of Boris.”
+11	2	1	Зина	8	1	Зин	N+Prop+Sem/Sur-Fem+Sg+Err/Orth-downcased-prop+Nom	Зин+N+Prop+Sem/Sur-Fem+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+11	2	1	Зина	8	2	Зин	N+Prop+Sem/Sur-Fem+Sg+Nom	Зин+N+Prop+Sem/Sur-Fem+Sg+Nom		SpaceAfter=No		
+11	2	1	Зина	8	3	Зин	N+Prop+Sem/Sur-Mal+Sg+Err/Orth-downcased-prop+Prp	Зин+N+Prop+Sem/Sur-Mal+Sg+Err/Orth-downcased-prop+Prp		SpaceAfter=No		
+11	2	1	Зина	8	4	Зин	N+Prop+Sem/Sur-Mal+Sg+Prp	Зин+N+Prop+Sem/Sur-Mal+Sg+Prp		SpaceAfter=No		
+11	2	1	Зина	8	5	Зина	N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom	Зина+N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+11	2	1	Зина	8	6	Зина	N+Prop+Sem/Fem+Sg+Nom	Зина+N+Prop+Sem/Fem+Sg+Nom	correct	SpaceAfter=No		
+11	2	1	Зина	8	7	Зина	N+Prop+Sem/Sur-Fem+Sg+Err/Orth-downcased-prop+Nom	Зина+N+Prop+Sem/Sur-Fem+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+11	2	1	Зина	8	8	Зина	N+Prop+Sem/Sur-Fem+Sg+Nom	Зина+N+Prop+Sem/Sur-Fem+Sg+Nom		SpaceAfter=No		
+11	3		,	1	1	,	PUNCT	,+PUNCT				
+11	4		—	1	1	—	PUNCT	—+PUNCT				
+11	5	2	водзӧ	6	1	водз	A+Sg+Ill	водз+A+Sg+Ill				
+11	5	2	водзӧ	6	2	водз	A+Sg+Nom+PxSg1	водз+A+Sg+Nom+PxSg1				
+11	5	2	водзӧ	6	3	водз	N+Relat+Sg+Ill	водз+N+Relat+Sg+Ill				
+11	5	2	водзӧ	6	4	водз	N+Relat+Sg+Nom+PxSg1	водз+N+Relat+Sg+Nom+PxSg1				
+11	5	2	водзӧ	6	5	водзӧ	Adv+Ill	водзӧ+Adv+Ill	correct			
+11	5	2	водзӧ	6	6	водзӧ	Po+Sg+Ill	водзӧ+Po+Sg+Ill				
+11	6	3	висьтавсис	1	1	висьтавсьыны	V+Refl+Ind+Prt1+Sg3	висьтавсьыны+V+Refl+Ind+Prt1+Sg3				
+11	7	4	письмӧын	1	1	письмӧ	N+Sg+Ine	письмӧ+N+Sg+Ine		SpaceAfter=No		
+11	8		,	1	1	,	PUNCT	,+PUNCT				
+11	9		—	1	1	—	PUNCT	—+PUNCT				
+11	10	5	муніс	1	1	мунны	V+IV+Ind+Prt1+Sg3	мунны+V+IV+Ind+Prt1+Sg3				
+11	11	6	Дубравникӧ	0					NO ANALYSIS			
+11	12	7	видлавны	2	1	видлавны	V+TV+ConNeg+Pl3	видлавны+V+TV+ConNeg+Pl3				
+11	12	7	видлавны	2	2	видлавны	V+TV+Inf	видлавны+V+TV+Inf	correct			
+11	13	8	мусинсӧ	2	1	мусин	N+Sg+Acc+PxSg3	мусин+N+Sg+Acc+PxSg3	correct			
+11	13	8	мусинсӧ	2	2	мусин	N+Sg+Nom+Clt/soe	мусин+N+Sg+Nom+Clt/soe				
+11	14	9	да	3	1	да	Adv+Parenthetic	да+Adv+Parenthetic				
+11	14	9	да	3	2	да	CC	да+CC	correct			
+11	14	9	да	3	3	да	CS	да+CS				
+11	15	10	видзӧдлыны	4	1	видзӧдлыны	V+TV+ConNeg+Pl3	видзӧдлыны+V+TV+ConNeg+Pl3		SpaceAfter=No		
+11	15	10	видзӧдлыны	4	2	видзӧдлыны	V+TV+Inf	видзӧдлыны+V+TV+Inf	correct	SpaceAfter=No		
+11	15	10	видзӧдлыны	4	3	видзӧдны	V+IV+Der/l+IV+ConNeg+Pl3	видзӧдны+V+IV+Der/l+IV+ConNeg+Pl3		SpaceAfter=No		
+11	15	10	видзӧдлыны	4	4	видзӧдны	V+IV+Der/l+IV+Inf	видзӧдны+V+IV+Der/l+IV+Inf		SpaceAfter=No		
+11	16		,	1	1	,	PUNCT	,+PUNCT				
+11	17	11	оз-ӧ	3	1	оз	N+Sg+Nom+Qst/Oe	оз+N+Sg+Nom+Qst/Oe				
+11	17	11	оз-ӧ	3	2	оз	V+Neg+Ind+Prs+Pl3+Qst/Oe	оз+V+Neg+Ind+Prs+Pl3+Qst/Oe				
+11	17	11	оз-ӧ	3	3	оз	V+Neg+Ind+Prs+Sg3+Qst/Oe	оз+V+Neg+Ind+Prs+Sg3+Qst/Oe	correct			
+11	18	12	позь	2	1	позьны	V+IV+ConNeg	позьны+V+IV+ConNeg	correct			
+11	18	12	позь	2	2	позьны	V+IV+Imprt+Sg2	позьны+V+IV+Imprt+Sg2				
+11	19	13	отсавны	2	1	отсавны	V+IV+ConNeg+Pl3	отсавны+V+IV+ConNeg+Pl3				
+11	19	13	отсавны	2	2	отсавны	V+IV+Inf	отсавны+V+IV+Inf	correct			
+11	20	14	Борислы	4	1	Борис	N+Prop+Sem/Mal+Sg+Dat	Борис+N+Prop+Sem/Mal+Sg+Dat	correct			
+11	20	14	Борислы	4	2	Борис	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Dat	Борис+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Dat				
+11	20	14	Борислы	4	3	Борис	N+Prop+Sem/Sur+Sg+Dat	Борис+N+Prop+Sem/Sur+Sg+Dat				
+11	20	14	Борислы	4	4	Борис	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Dat	Борис+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Dat				
+11	21	15	пышйыны	2	1	пышйыны	V+IV+ConNeg+Pl3	пышйыны+V+IV+ConNeg+Pl3		SpaceAfter=No		
+11	21	15	пышйыны	2	2	пышйыны	V+IV+Inf	пышйыны+V+IV+Inf	correct	SpaceAfter=No		
+11	22		»	1	1	»	PUNCT	»+PUNCT		SpaceAfter=No		
+11	23		.	1	1	.	PUNCT	.+PUNCT				
+12	1	1	Сэсся	1	1	сэсся	Adv	сэсся+Adv			Сэсся босьтіс письмӧсӧ, виччысьӧмӧн косьтіс сійӧс лампа весьтын да ӧзтіс изтӧг тыдалана намерениеӧн сотны сійӧс.	Presently she took the letter, carefully dried it over the lamp, and lit a match with the evident intention of setting fire to it.
+12	2	2	босьтіс	2	1	босьтны	V+IV+Ind+Prt1+Sg3	босьтны+V+IV+Ind+Prt1+Sg3				
+12	2	2	босьтіс	2	2	босьтны	V+TV+Ind+Prt1+Sg3	босьтны+V+TV+Ind+Prt1+Sg3	correct			
+12	3	3	письмӧсӧ	2	1	письмӧ	N+Sg+Acc+PxSg3	письмӧ+N+Sg+Acc+PxSg3	correct	SpaceAfter=No		
+12	3	3	письмӧсӧ	2	2	письмӧ	N+Sg+Nom+Clt/soe	письмӧ+N+Sg+Nom+Clt/soe		SpaceAfter=No		
+12	4		,	1	1	,	PUNCT	,+PUNCT				
+12	5	4	виччысьӧмӧн	1	1	виччысьны	V+TV+Der+Der/wm+Der/NomAct+N+Sg+Ins	виччысьны+V+TV+Der+Der/wm+Der/NomAct+N+Sg+Ins				
+12	6	5	косьтіс	1	1	косьтыны	V+TV+Ind+Prt1+Sg3	косьтыны+V+TV+Ind+Prt1+Sg3				
+12	7	6	сійӧс	1	1	сійӧ	Pron+Pers+Sg3+Acc	сійӧ+Pron+Pers+Sg3+Acc				
+12	8	7	лампа	1	1	лампа	N+Sg+Nom	лампа+N+Sg+Nom				
+12	9	8	весьтын	2	1	весьт	N+Sg+Ine	весьт+N+Sg+Ine				
+12	9	8	весьтын	2	2	весьтын	Po+Sg+Ine	весьтын+Po+Sg+Ine	correct			
+12	10	9	да	3	1	да	Adv+Parenthetic	да+Adv+Parenthetic				
+12	10	9	да	3	2	да	CC	да+CC	correct			
+12	10	9	да	3	3	да	CS	да+CS				
+12	11	10	ӧзтіс	2	1	ӧзтны	V+IV+Ind+Prt1+Sg3	ӧзтны+V+IV+Ind+Prt1+Sg3				
+12	11	10	ӧзтіс	2	2	ӧзтыны	V+TV+Ind+Prt1+Sg3	ӧзтыны+V+TV+Ind+Prt1+Sg3	correct			
+12	12	11	изтӧг	3	1	Из	N+Prop+Sem/Plc+Sg+Err/Orth-downcased-prop+Car	Из+N+Prop+Sem/Plc+Sg+Err/Orth-downcased-prop+Car				
+12	12	11	изтӧг	3	2	из	N+Sg+Car	из+N+Sg+Car	correct			
+12	12	11	изтӧг	3	3	изны	V+TV+VCar	изны+V+TV+VCar				
+12	13	12	тыдалана	4	1	тыдавны	V+IV+Der+Der/An+PrsPrc+N+Sg+Prp	тыдавны+V+IV+Der+Der/An+PrsPrc+N+Sg+Prp				
+12	13	12	тыдалана	4	2	тыдавны	V+IV+Der+Der/Ana+Adv	тыдавны+V+IV+Der+Der/Ana+Adv				
+12	13	12	тыдалана	4	3	тыдавны	V+IV+Der+Der/Ana+N+Sg+Nom	тыдавны+V+IV+Der+Der/Ana+N+Sg+Nom	correct			
+12	13	12	тыдалана	4	4	тыдалана	N+Sg+Nom	тыдалана+N+Sg+Nom				
+12	14	13	намерениеӧн	1	1	намерение	N+Sg+Ins	намерение+N+Sg+Ins				
+12	15	14	сотны	2	1	сотны	V+TV+ConNeg+Pl3	сотны+V+TV+ConNeg+Pl3				
+12	15	14	сотны	2	2	сотны	V+TV+Inf	сотны+V+TV+Inf	correct			
+12	16	15	сійӧс	1	1	сійӧ	Pron+Pers+Sg3+Acc	сійӧ+Pron+Pers+Sg3+Acc		SpaceAfter=No		
+12	17		.	1	1	.	PUNCT	.+PUNCT				
+13	1		—	1	1	—	PUNCT	—+PUNCT			— Ог чайт, медым найӧ вермисны сэтшӧм регыдӧн тӧдмавны, — вочавидзис Лена.	“I do not think they could discover it so soon,” Lena answered.
+13	2	1	Ог	1	1	оз	V+Neg+Ind+Prs+Sg1	оз+V+Neg+Ind+Prs+Sg1				
+13	3	2	чайт	4	1	чайтны	V+IV+ConNeg	чайтны+V+IV+ConNeg		SpaceAfter=No		
+13	3	2	чайт	4	2	чайтны	V+IV+Imprt+Sg2	чайтны+V+IV+Imprt+Sg2		SpaceAfter=No		
+13	3	2	чайт	4	3	чайтны	V+TV+ConNeg	чайтны+V+TV+ConNeg	correct	SpaceAfter=No		
+13	3	2	чайт	4	4	чайтны	V+TV+Imprt+Sg2	чайтны+V+TV+Imprt+Sg2		SpaceAfter=No		
+13	4		,	1	1	,	PUNCT	,+PUNCT				
+13	5	3	медым	1	1	медым	CS	медым+CS				
+13	6	4	найӧ	1	1	сійӧ	Pron+Pers+Pl3+Nom	сійӧ+Pron+Pers+Pl3+Nom				
+13	7	5	вермисны	2	1	вермыны	V+IV+Ind+Prt1+Pl3	вермыны+V+IV+Ind+Prt1+Pl3	correct			
+13	7	5	вермисны	2	2	вермыны	V+TV+Ind+Prt1+Pl3	вермыны+V+TV+Ind+Prt1+Pl3				
+13	8	6	сэтшӧм	3	1	сэтшӧм	A+Dem	сэтшӧм+A+Dem	correct			
+13	8	6	сэтшӧм	3	2	сэтшӧм	A+Dem+Sg+Nom	сэтшӧм+A+Dem+Sg+Nom				
+13	8	6	сэтшӧм	3	3	сэтшӧм	A+Sg+Nom	сэтшӧм+A+Sg+Nom				
+13	9	7	регыдӧн	1	1	регыд	A+Sg+Ins	регыд+A+Sg+Ins				
+13	10	8	тӧдмавны	2	1	тӧдмавны	V+TV+ConNeg+Pl3	тӧдмавны+V+TV+ConNeg+Pl3		SpaceAfter=No		
+13	10	8	тӧдмавны	2	2	тӧдмавны	V+TV+Inf	тӧдмавны+V+TV+Inf	correct	SpaceAfter=No		
+13	11		,	1	1	,	PUNCT	,+PUNCT				
+13	12		—	1	1	—	PUNCT	—+PUNCT				
+13	13	9	вочавидзис	1	1	вочавидзны	V+IV+Ind+Prt1+Sg3	вочавидзны+V+IV+Ind+Prt1+Sg3				
+13	14	10	Лена	4	1	Лен	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Prp	Лен+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Prp		SpaceAfter=No		
+13	14	10	Лена	4	2	Лен	N+Prop+Sem/Sur+Sg+Prp	Лен+N+Prop+Sem/Sur+Sg+Prp		SpaceAfter=No		
+13	14	10	Лена	4	3	Лена	N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom	Лена+N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+13	14	10	Лена	4	4	Лена	N+Prop+Sem/Fem+Sg+Nom	Лена+N+Prop+Sem/Fem+Sg+Nom	correct	SpaceAfter=No		
+13	15		.	1	1	.	PUNCT	.+PUNCT				
+14	1		—	1	1	—	PUNCT	—+PUNCT			— Борис водзджыксӧ некор эз вӧвлы Дубравникын.	“ Boris has never been in Dubravnik before.
+14	2	1	Борис	5	1	Борис	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom	Борис+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom				
+14	2	1	Борис	5	2	Борис	N+Prop+Sem/Mal+Sg+Nom	Борис+N+Prop+Sem/Mal+Sg+Nom	correct			
+14	2	1	Борис	5	3	Борис	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom	Борис+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom				
+14	2	1	Борис	5	4	Борис	N+Prop+Sem/Sur+Sg+Nom	Борис+N+Prop+Sem/Sur+Sg+Nom				
+14	2	1	Борис	5	5	борны	V+TV+Ind+Prt1+Sg3	борны+V+TV+Ind+Prt1+Sg3				
+14	3	2	водзджыксӧ	5	1	водз	A+Comp+Clt/soe	водз+A+Comp+Clt/soe				
+14	3	2	водзджыксӧ	5	2	водз	A+Comp+Sg+Acc+PxSg3	водз+A+Comp+Sg+Acc+PxSg3				
+14	3	2	водзджыксӧ	5	3	водз	A+Comp+Sg+Nom+Clt/soe	водз+A+Comp+Sg+Nom+Clt/soe				
+14	3	2	водзджыксӧ	5	4	водз	Adv+Comp+Clt/soe	водз+Adv+Comp+Clt/soe				
+14	3	2	водзджыксӧ	5	5	водзджык	Adv+Clt/soe	водзджык+Adv+Clt/soe	correct			
+14	4	3	некор	1	1	некор	Adv+Neg	некор+Adv+Neg				
+14	5	4	эз	2	1	оз	V+Neg+Ind+Prt1+Pl3	оз+V+Neg+Ind+Prt1+Pl3				
+14	5	4	эз	2	2	оз	V+Neg+Ind+Prt1+Sg3	оз+V+Neg+Ind+Prt1+Sg3	correct			
+14	6	5	вӧвлы	5	1	вӧв	N+Sg+Dat	вӧв+N+Sg+Dat				
+14	6	5	вӧвлы	5	2	вӧвлыны	V+IV+ConNeg	вӧвлыны+V+IV+ConNeg	correct			
+14	6	5	вӧвлы	5	3	вӧвлыны	V+IV+Imprt+Sg2	вӧвлыны+V+IV+Imprt+Sg2				
+14	6	5	вӧвлы	5	4	вӧвны	V+IV+Der/l+IV+ConNeg	вӧвны+V+IV+Der/l+IV+ConNeg				
+14	6	5	вӧвлы	5	5	вӧвны	V+IV+Der/l+IV+Imprt+Sg2	вӧвны+V+IV+Der/l+IV+Imprt+Sg2				
+14	7	6	Дубравникын	0					NO ANALYSIS	SpaceAfter=No		
+14	8		.	1	1	.	PUNCT	.+PUNCT				
+15	1		—	1	1	—	PUNCT	—+PUNCT			— Тайӧ эськӧ вель ёна кокньӧдіс пышйӧмсӧ.	“The rescue would be so much easier.
+15	2	1	Тайӧ	1	1	тайӧ	Pron+Dem+Sg+Nom	тайӧ+Pron+Dem+Sg+Nom				
+15	3	2	эськӧ	1	1	эськӧ	Adv	эськӧ+Adv				
+15	4	3	вель	1	1	вель	Adv+Deg	вель+Adv+Deg				
+15	5	4	ёна	3	1	ён	A+Der+Der/a	ён+A+Der+Der/a				
+15	5	4	ёна	3	2	ён	A+Sg+Prp	ён+A+Sg+Prp				
+15	5	4	ёна	3	3	ёна	Adv	ёна+Adv	correct			
+15	6	5	кокньӧдіс	1	1	кокньӧдны	V+TV+Ind+Prt1+Sg3	кокньӧдны+V+TV+Ind+Prt1+Sg3				
+15	7	6	пышйӧмсӧ	3	1	пышйыны	V+IV+Der+Der/wm+Der/NomAct+N+Sg+Acc+PxSg3	пышйыны+V+IV+Der+Der/wm+Der/NomAct+N+Sg+Acc+PxSg3	correct	SpaceAfter=No		
+15	7	6	пышйӧмсӧ	3	2	пышйыны	V+IV+Der+Der/wm+Der/NomAct+N+Sg+Nom+Clt/soe	пышйыны+V+IV+Der+Der/wm+Der/NomAct+N+Sg+Nom+Clt/soe		SpaceAfter=No		
+15	7	6	пышйӧмсӧ	3	3	пышйыны	V+IV+Der+Der/wm+PastPtc+Clt/soe	пышйыны+V+IV+Der+Der/wm+PastPtc+Clt/soe		SpaceAfter=No		
+15	8		.	1	1	.	PUNCT	.+PUNCT				
+16	1	1	Да	3	1	да	Adv+Parenthetic	да+Adv+Parenthetic	correct	SpaceAfter=No	Да, пӧлинӧ, кӧн нӧ тайӧ Василийыс?	And, by-the-by, where’s Vasily himself?
+16	1	1	Да	3	2	да	CC	да+CC		SpaceAfter=No		
+16	1	1	Да	3	3	да	CS	да+CS		SpaceAfter=No		
+16	2		,	1	1	,	PUNCT	,+PUNCT				
+16	3	2	пӧлинӧ	0					NO ANALYSIS	SpaceAfter=No		
+16	4		,	1	1	,	PUNCT	,+PUNCT				
+16	5	3	кӧн	3	1	кӧн	N+Sg+Nom	кӧн+N+Sg+Nom				
+16	5	3	кӧн	3	2	кӧні	Adv+Interr+Ine	кӧні+Adv+Interr+Ine	correct			
+16	5	3	кӧн	3	3	кӧні	v2+Adv+Interr+Ine	кӧні+v2+Adv+Interr+Ine				
+16	6	4	нӧ	1	1	нӧ	Adv	нӧ+Adv				
+16	7	5	тайӧ	1	1	тайӧ	Pron+Dem+Sg+Nom	тайӧ+Pron+Dem+Sg+Nom				
+16	8	6	Василийыс	2	1	Василий	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom+PxSg3	Василий+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom+PxSg3		SpaceAfter=No		
+16	8	6	Василийыс	2	2	Василий	N+Prop+Sem/Mal+Sg+Nom+PxSg3	Василий+N+Prop+Sem/Mal+Sg+Nom+PxSg3	correct	SpaceAfter=No		
+16	9		?	1	1	?	PUNCT	?+PUNCT				
+17	1	1	Мыйла	3	1	мый	Pron+Interr+Sg+Cns	мый+Pron+Interr+Sg+Cns	correct		Мыйла ті энӧ вайӧдӧй сійӧс аскӧдныд?	Why haven’t you brought him with you?
+17	1	1	Мыйла	3	2	мыйла	Adv+Qnt	мыйла+Adv+Qnt				
+17	1	1	Мыйла	3	3	мыйла	CS	мыйла+CS				
+17	2	2	ті	1	1	тэ	Pron+Pers+Pl2+Nom	тэ+Pron+Pers+Pl2+Nom				
+17	3	3	энӧ	2	1	оз	V+Neg+Imprt+Pl2	оз+V+Neg+Imprt+Pl2				
+17	3	3	энӧ	2	2	оз	V+Neg+Ind+Prt1+Pl2	оз+V+Neg+Ind+Prt1+Pl2	correct			
+17	4	4	вайӧдӧй	1	1	вайӧдны	v1+V+TV+Imprt+Pl2	вайӧдны+v1+V+TV+Imprt+Pl2				
+17	5	5	сійӧс	1	1	сійӧ	Pron+Pers+Sg3+Acc	сійӧ+Pron+Pers+Sg3+Acc				
+17	6	6	аскӧдныд	1	1	ас	Pron+Refl+Pl2+Com+So/CP	ас+Pron+Refl+Pl2+Com+So/CP		SpaceAfter=No		
+17	7		?	1	1	?	PUNCT	?+PUNCT				
+18	1		—	1	1	—	PUNCT	—+PUNCT			— Тырмас весиг сы вылӧ, медым нуӧдлыны тіянӧс концертъяс да операяс вылӧ.	“And even to spare something for taking you to concerts or the opera!”
+18	2	1	Тырмас	1	1	тырмыны	V+IV+Ind+Fut+Sg3	тырмыны+V+IV+Ind+Fut+Sg3				
+18	3	2	весиг	1	1	весиг	Adv	весиг+Adv				
+18	4	3	сы	2	1	сійӧ	Pron+Dem	сійӧ+Pron+Dem	correct			
+18	4	3	сы	2	2	сійӧ	Pron+Pers+Sg3+Cmpl	сійӧ+Pron+Pers+Sg3+Cmpl				
+18	5	4	вылӧ	6	1	выв	N+Relat+Err/Orth-l-retention+Sg+Nom+PxSg1	выв+N+Relat+Err/Orth-l-retention+Sg+Nom+PxSg1		SpaceAfter=No		
+18	5	4	вылӧ	6	2	выв	N+Relat+Sg+Err/Orth-l-retention+Nom+PxSg1	выв+N+Relat+Sg+Err/Orth-l-retention+Nom+PxSg1		SpaceAfter=No		
+18	5	4	вылӧ	6	3	выв	N+Relat+Sg+Ill	выв+N+Relat+Sg+Ill		SpaceAfter=No		
+18	5	4	вылӧ	6	4	вывны	V+IV+Ind+Prs+Sg3	вывны+V+IV+Ind+Prs+Sg3		SpaceAfter=No		
+18	5	4	вылӧ	6	5	вылӧ	Adv+Ill	вылӧ+Adv+Ill		SpaceAfter=No		
+18	5	4	вылӧ	6	6	вылӧ	Po+Sg+Ill	вылӧ+Po+Sg+Ill	correct	SpaceAfter=No		
+18	6		,	1	1	,	PUNCT	,+PUNCT				
+18	7	5	медым	1	1	медым	CS	медым+CS				
+18	8	6	нуӧдлыны	2	1	нуӧдлыны	V+IV+ConNeg+Pl3	нуӧдлыны+V+IV+ConNeg+Pl3				
+18	8	6	нуӧдлыны	2	2	нуӧдлыны	V+IV+Inf	нуӧдлыны+V+IV+Inf	correct			
+18	9	7	тіянӧс	1	1	тэ	Pron+Pers+Pl2+Acc	тэ+Pron+Pers+Pl2+Acc				
+18	10	8	концертъяс	1	1	концерт	N+Pl+Nom	концерт+N+Pl+Nom				
+18	11	9	да	3	1	да	Adv+Parenthetic	да+Adv+Parenthetic				
+18	11	9	да	3	2	да	CC	да+CC	correct			
+18	11	9	да	3	3	да	CS	да+CS				
+18	12	10	операяс	1	1	опера	N+Pl+Nom	опера+N+Pl+Nom				
+18	13	11	вылӧ	6	1	выв	N+Relat+Err/Orth-l-retention+Sg+Nom+PxSg1	выв+N+Relat+Err/Orth-l-retention+Sg+Nom+PxSg1		SpaceAfter=No		
+18	13	11	вылӧ	6	2	выв	N+Relat+Sg+Err/Orth-l-retention+Nom+PxSg1	выв+N+Relat+Sg+Err/Orth-l-retention+Nom+PxSg1		SpaceAfter=No		
+18	13	11	вылӧ	6	3	выв	N+Relat+Sg+Ill	выв+N+Relat+Sg+Ill		SpaceAfter=No		
+18	13	11	вылӧ	6	4	вывны	V+IV+Ind+Prs+Sg3	вывны+V+IV+Ind+Prs+Sg3		SpaceAfter=No		
+18	13	11	вылӧ	6	5	вылӧ	Adv+Ill	вылӧ+Adv+Ill		SpaceAfter=No		
+18	13	11	вылӧ	6	6	вылӧ	Po+Sg+Ill	вылӧ+Po+Sg+Ill	correct	SpaceAfter=No		
+18	14		.	1	1	.	PUNCT	.+PUNCT				
+19	1	1	Сэсся	1	1	сэсся	Adv	сэсся+Adv			Сэсся сійӧ ньӧжйӧник бӧр пырис аслас ӧтка комнатаӧ.	Then he returned slowly to his solitary room.
+19	2	2	сійӧ	1	1	сійӧ	Pron+Pers+Sg3+Nom	сійӧ+Pron+Pers+Sg3+Nom				
+19	3	3	ньӧжйӧник	1	1	ньӧжйӧник	Adv	ньӧжйӧник+Adv				
+19	4	4	бӧр	2	1	бӧр	Adv	бӧр+Adv	correct			
+19	4	4	бӧр	2	2	бӧр	N+Relat+Sg+Nom	бӧр+N+Relat+Sg+Nom				
+19	5	5	пырис	1	1	пырны	V+IV+Ind+Prt1+Sg3	пырны+V+IV+Ind+Prt1+Sg3				
+19	6	6	аслас	1	1	ас	Pron+Poss+Sg3	ас+Pron+Poss+Sg3				
+19	7	7	ӧтка	1	1	ӧтка	A+Sg+Nom	ӧтка+A+Sg+Nom				
+19	8	8	комнатаӧ	2	1	комната	N+Sg+Ill	комната+N+Sg+Ill	correct	SpaceAfter=No		
+19	8	8	комнатаӧ	2	2	комната	N+Sg+Nom+PxSg1	комната+N+Sg+Nom+PxSg1		SpaceAfter=No		
+19	9		.	1	1	.	PUNCT	.+PUNCT				
+20	1	1	Андрейлы	4	1	Андрей	N+Prop+Sem/Mal+Sg+Dat	Андрей+N+Prop+Sem/Mal+Sg+Dat	correct		Андрейлы тайӧс колӧ вӧлі гӧгӧрвоны аслыс.	He ought to have understood this for himself.
+20	1	1	Андрейлы	4	2	Андрей	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Dat	Андрей+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Dat				
+20	1	1	Андрейлы	4	3	Андрей	N+Prop+Sem/Sur+Sg+Dat	Андрей+N+Prop+Sem/Sur+Sg+Dat				
+20	1	1	Андрейлы	4	4	Андрей	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Dat	Андрей+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Dat				
+20	2	2	тайӧс	1	1	тайӧ	Pron+Dem+Sg+Acc	тайӧ+Pron+Dem+Sg+Acc				
+20	3	3	колӧ	4	1	ковны	V+IV+Ind+Prs+Sg3	ковны+V+IV+Ind+Prs+Sg3	correct			
+20	3	3	колӧ	4	2	ковны	V+TV+Ind+Prs+Sg3	ковны+V+TV+Ind+Prs+Sg3				
+20	3	3	колӧ	4	3	кол	N+Sg+Ill	кол+N+Sg+Ill				
+20	3	3	колӧ	4	4	кол	N+Sg+Nom+PxSg1	кол+N+Sg+Nom+PxSg1				
+20	4	4	вӧлі	3	1	вӧвны	V+IV+Ind+Prt1+Err/Dial+Sg3	вӧвны+V+IV+Ind+Prt1+Err/Dial+Sg3				
+20	4	4	вӧлі	3	2	вӧвны	V+IV+Ind+Prt1+Sg1	вӧвны+V+IV+Ind+Prt1+Sg1				
+20	4	4	вӧлі	3	3	вӧвны	V+IV+Ind+Prt1+Sg3	вӧвны+V+IV+Ind+Prt1+Sg3	correct			
+20	5	5	гӧгӧрвоны	2	1	гӧгӧрвоны	V+TV+ConNeg+Pl3	гӧгӧрвоны+V+TV+ConNeg+Pl3				
+20	5	5	гӧгӧрвоны	2	2	гӧгӧрвоны	V+TV+Inf	гӧгӧрвоны+V+TV+Inf	correct			
+20	6	6	аслыс	1	1	ас	Pron+Refl+Sg3+Dat	ас+Pron+Refl+Sg3+Dat		SpaceAfter=No		
+20	7		.	1	1	.	PUNCT	.+PUNCT				
+21	1	1	Андрей	4	1	Андрей	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom	Андрей+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom			Андрей видліс ӧтисӧ и мӧдсӧ, но успех эз лӧсяв усердиелы.	Andrey tried both, but with more zeal than success.
+21	1	1	Андрей	4	2	Андрей	N+Prop+Sem/Mal+Sg+Nom	Андрей+N+Prop+Sem/Mal+Sg+Nom	correct			
+21	1	1	Андрей	4	3	Андрей	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom	Андрей+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom				
+21	1	1	Андрей	4	4	Андрей	N+Prop+Sem/Sur+Sg+Nom	Андрей+N+Prop+Sem/Sur+Sg+Nom				
+21	2	2	видліс	1	1	видлыны	V+TV+Ind+Prt1+Sg3	видлыны+V+TV+Ind+Prt1+Sg3				
+21	3	3	ӧтисӧ	2	1	ӧти	v1+Num+Card+Sg+Acc+PxSg3	ӧти+v1+Num+Card+Sg+Acc+PxSg3	correct			
+21	3	3	ӧтисӧ	2	2	ӧти	v1+Num+Card+Sg+Nom+Clt/soe	ӧти+v1+Num+Card+Sg+Nom+Clt/soe				
+21	4	4	и	3	1	и	CC	и+CC	correct			
+21	4	4	и	3	2	и	N+ABBR	и+N+ABBR				
+21	4	4	и	3	3	и	Pcle	и+Pcle				
+21	5	5	мӧдсӧ	4	1	мӧд	A+Ord+Sg+Acc+PxSg3	мӧд+A+Ord+Sg+Acc+PxSg3	correct	SpaceAfter=No		
+21	5	5	мӧдсӧ	4	2	мӧд	A+Ord+Sg+Nom+Clt/soe	мӧд+A+Ord+Sg+Nom+Clt/soe		SpaceAfter=No		
+21	5	5	мӧдсӧ	4	3	мӧдны	V+IV+ConNeg+Clt/soe	мӧдны+V+IV+ConNeg+Clt/soe		SpaceAfter=No		
+21	5	5	мӧдсӧ	4	4	мӧдны	V+IV+Imprt+Sg2+Clt/soe	мӧдны+V+IV+Imprt+Sg2+Clt/soe		SpaceAfter=No		
+21	6		,	1	1	,	PUNCT	,+PUNCT				
+21	7	6	но	3	1	но	Adv	но+Adv				
+21	7	6	но	3	2	но	CC	но+CC	correct			
+21	7	6	но	3	3	но	Interj	но+Interj				
+21	8	7	успех	1	1	успех	N+Sg+Nom	успех+N+Sg+Nom				
+21	9	8	эз	2	1	оз	V+Neg+Ind+Prt1+Pl3	оз+V+Neg+Ind+Prt1+Pl3				
+21	9	8	эз	2	2	оз	V+Neg+Ind+Prt1+Sg3	оз+V+Neg+Ind+Prt1+Sg3	correct			
+21	10	9	лӧсяв	2	1	лӧсявны	V+IV+ConNeg	лӧсявны+V+IV+ConNeg	correct			
+21	10	9	лӧсяв	2	2	лӧсявны	V+IV+Imprt+Sg2	лӧсявны+V+IV+Imprt+Sg2				
+21	11	10	усердиелы	0					NO ANALYSIS	SpaceAfter=No		
+21	12		.	1	1	.	PUNCT	.+PUNCT				
+22	1	1	Сійӧ	1	1	сійӧ	Pron+Pers+Sg3+Nom	сійӧ+Pron+Pers+Sg3+Nom			Сійӧ чувствуйтіс ас пытшсьыс энтузиазмӧн тыр, ыпъялысь сьӧлӧм, да ылӧ эз вӧв веськодьӧн мичлун да поэзия дорӧ.	He felt within him an ardent enthusiastic soul; he was far from being insensible to what was beautiful and poetical.
+22	2	2	чувствуйтіс	1	1	чувствуйтны	V+IV+Ind+Prt1+Sg3	чувствуйтны+V+IV+Ind+Prt1+Sg3				
+22	3	3	ас	1	1	ас	Pron+Det+Refl+Abs	ас+Pron+Det+Refl+Abs				
+22	4	4	пытшсьыс	2	1	пытш	N+Sg+Ela+PxSg3+So/CP	пытш+N+Sg+Ela+PxSg3+So/CP				
+22	4	4	пытшсьыс	2	2	пытшкысь	Po+Sg+Ela+PxSg3	пытшкысь+Po+Sg+Ela+PxSg3	correct			
+22	5	5	энтузиазмӧн	1	1	энтузиазм	N+Sg+Ins	энтузиазм+N+Sg+Ins				
+22	6	6	тыр	3	1	тыр	A+Sg+Nom	тыр+A+Sg+Nom	correct	SpaceAfter=No		
+22	6	6	тыр	3	2	тырны	V+IV+ConNeg	тырны+V+IV+ConNeg		SpaceAfter=No		
+22	6	6	тыр	3	3	тырны	V+IV+Imprt+Sg2	тырны+V+IV+Imprt+Sg2		SpaceAfter=No		
+22	7		,	1	1	,	PUNCT	,+PUNCT				
+22	8	7	ыпъялысь	2	1	ыпъявны	V+IV+Der+Der/NomAg+N+Sg+Nom	ыпъявны+V+IV+Der+Der/NomAg+N+Sg+Nom				
+22	8	7	ыпъялысь	2	2	ыпъявны	V+IV+Der+Der/ysj+ActPrsPtc	ыпъявны+V+IV+Der+Der/ysj+ActPrsPtc	correct			
+22	9	8	сьӧлӧм	1	1	сьӧлӧм	N+Sg+Nom	сьӧлӧм+N+Sg+Nom		SpaceAfter=No		
+22	10		,	1	1	,	PUNCT	,+PUNCT				
+22	11	9	да	3	1	да	Adv+Parenthetic	да+Adv+Parenthetic				
+22	11	9	да	3	2	да	CC	да+CC	correct			
+22	11	9	да	3	3	да	CS	да+CS				
+22	12	10	ылӧ	1	1	ылӧ	Adv+Ill	ылӧ+Adv+Ill				
+22	13	11	эз	2	1	оз	V+Neg+Ind+Prt1+Pl3	оз+V+Neg+Ind+Prt1+Pl3				
+22	13	11	эз	2	2	оз	V+Neg+Ind+Prt1+Sg3	оз+V+Neg+Ind+Prt1+Sg3	correct			
+22	14	12	вӧв	3	1	вӧв	N+Sg+Nom	вӧв+N+Sg+Nom				
+22	14	12	вӧв	3	2	вӧвны	V+IV+ConNeg	вӧвны+V+IV+ConNeg	correct			
+22	14	12	вӧв	3	3	вӧвны	V+IV+Imprt+Sg2	вӧвны+V+IV+Imprt+Sg2				
+22	15	13	веськодьӧн	1	1	веськодь	A+Sg+Ins	веськодь+A+Sg+Ins				
+22	16	14	мичлун	1	1	мичлун	N+Sg+Nom	мичлун+N+Sg+Nom				
+22	17	15	да	3	1	да	Adv+Parenthetic	да+Adv+Parenthetic				
+22	17	15	да	3	2	да	CC	да+CC	correct			
+22	17	15	да	3	3	да	CS	да+CS				
+22	18	16	поэзия	1	1	поэзия	N+Sg+Nom	поэзия+N+Sg+Nom				
+22	19	17	дорӧ	5	1	Дорӧ	N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom	Дорӧ+N+Prop+Sem/Fem+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+22	19	17	дорӧ	5	2	дор	N+Relat+Sg+Ill	дор+N+Relat+Sg+Ill		SpaceAfter=No		
+22	19	17	дорӧ	5	3	дор	N+Relat+Sg+Nom+PxSg1	дор+N+Relat+Sg+Nom+PxSg1		SpaceAfter=No		
+22	19	17	дорӧ	5	4	дорны	V+TV+Ind+Prs+Sg3	дорны+V+TV+Ind+Prs+Sg3		SpaceAfter=No		
+22	19	17	дорӧ	5	5	дорӧ	Po+Sg+Ill	дорӧ+Po+Sg+Ill	correct	SpaceAfter=No		
+22	20		.	1	1	.	PUNCT	.+PUNCT				
+23	1	1	Сійӧ	1	1	сійӧ	Pron+Pers+Sg3+Nom	сійӧ+Pron+Pers+Sg3+Nom			Сійӧ тырвыйӧ ошкыліс медбӧръя террористическӧй актъяс, но эз вӧв сӧглас найӧ гӧгӧрвоӧдӧмӧн.	He thoroughly approved of the new acts of revolutionary terrorism, but he did not like their interpretation.
+23	2	2	тырвыйӧ	2	1	тырвыйӧ	Adv	тырвыйӧ+Adv	correct			
+23	2	2	тырвыйӧ	2	2	тырвыйӧ	Adv+Ill	тырвыйӧ+Adv+Ill				
+23	3	3	ошкыліс	1	1	ошкывны	V+IV+Ind+Prt1+Sg3	ошкывны+V+IV+Ind+Prt1+Sg3				
+23	4	4	медбӧръя	1	1	бӧръя	A+Superl+Sg+Nom	бӧръя+A+Superl+Sg+Nom				
+23	5	5	террористическӧй	1	1	террористическӧй	A+Sg+Nom	террористическӧй+A+Sg+Nom				
+23	6	6	актъяс	1	1	акт	N+Pl+Nom	акт+N+Pl+Nom		SpaceAfter=No		
+23	7		,	1	1	,	PUNCT	,+PUNCT				
+23	8	7	но	3	1	но	Adv	но+Adv				
+23	8	7	но	3	2	но	CC	но+CC	correct			
+23	8	7	но	3	3	но	Interj	но+Interj				
+23	9	8	эз	2	1	оз	V+Neg+Ind+Prt1+Pl3	оз+V+Neg+Ind+Prt1+Pl3				
+23	9	8	эз	2	2	оз	V+Neg+Ind+Prt1+Sg3	оз+V+Neg+Ind+Prt1+Sg3	correct			
+23	10	9	вӧв	3	1	вӧв	N+Sg+Nom	вӧв+N+Sg+Nom				
+23	10	9	вӧв	3	2	вӧвны	V+IV+ConNeg	вӧвны+V+IV+ConNeg	correct			
+23	10	9	вӧв	3	3	вӧвны	V+IV+Imprt+Sg2	вӧвны+V+IV+Imprt+Sg2				
+23	11	10	сӧглас	1	1	сӧглас	N+Sg+Nom	сӧглас+N+Sg+Nom				
+23	12	11	найӧ	1	1	сійӧ	Pron+Pers+Pl3+Nom	сійӧ+Pron+Pers+Pl3+Nom				
+23	13	12	гӧгӧрвоӧдӧмӧн	1	1	гӧгӧрвоӧдны	V+TV+Der+Der/wm+Der/NomAct+N+Sg+Ins	гӧгӧрвоӧдны+V+TV+Der+Der/wm+Der/NomAct+N+Sg+Ins		SpaceAfter=No		
+23	14		.	1	1	.	PUNCT	.+PUNCT				
+24	1	1	Сылӧн	2	1	сыв	N+Sg+Ins	сыв+N+Sg+Ins			Сылӧн мӧвпыс ловзис, сійӧ вочасӧн бӧр пузис аслас мӧвпалана спор влияние улын да тэрыбджыка кутіс восьлавны комната кузя.	His brain began to work, and gradually he grew warm over the argument, as he strode with quickened step up and down his room.
+24	1	1	Сылӧн	2	2	сійӧ	Pron+Pers+Sg3+Gen	сійӧ+Pron+Pers+Sg3+Gen	correct			
+24	2	2	мӧвпыс	1	1	мӧвп	N+Sg+Nom+PxSg3	мӧвп+N+Sg+Nom+PxSg3				
+24	3	3	ловзис	1	1	ловзьыны	V+IV+Ind+Prt1+Sg3	ловзьыны+V+IV+Ind+Prt1+Sg3		SpaceAfter=No		
+24	4		,	1	1	,	PUNCT	,+PUNCT				
+24	5	4	сійӧ	1	1	сійӧ	Pron+Pers+Sg3+Nom	сійӧ+Pron+Pers+Sg3+Nom				
+24	6	5	вочасӧн	0					NO ANALYSIS			
+24	7	6	бӧр	2	1	бӧр	Adv	бӧр+Adv	correct			
+24	7	6	бӧр	2	2	бӧр	N+Relat+Sg+Nom	бӧр+N+Relat+Sg+Nom				
+24	8	7	пузис	1	1	пузьыны	V+IV+Ind+Prt1+Sg3	пузьыны+V+IV+Ind+Prt1+Sg3				
+24	9	8	аслас	1	1	ас	Pron+Poss+Sg3	ас+Pron+Poss+Sg3				
+24	10	9	мӧвпалана	7	1	мӧвпавны	V+IV+Der+Der/An+PrsPrc+N+Sg+Prp	мӧвпавны+V+IV+Der+Der/An+PrsPrc+N+Sg+Prp				
+24	10	9	мӧвпалана	7	2	мӧвпавны	V+IV+Der+Der/Ana+Adv	мӧвпавны+V+IV+Der+Der/Ana+Adv	correct			
+24	10	9	мӧвпалана	7	3	мӧвпавны	V+IV+Der+Der/Ana+N+Sg+Nom	мӧвпавны+V+IV+Der+Der/Ana+N+Sg+Nom				
+24	10	9	мӧвпалана	7	4	мӧвпавны	V+TV+Der+Der/An+PrsPrc+N+Sg+Prp	мӧвпавны+V+TV+Der+Der/An+PrsPrc+N+Sg+Prp				
+24	10	9	мӧвпалана	7	5	мӧвпавны	V+TV+Der+Der/Ana+Adv	мӧвпавны+V+TV+Der+Der/Ana+Adv				
+24	10	9	мӧвпалана	7	6	мӧвпавны	V+TV+Der+Der/Ana+N+Sg+Nom	мӧвпавны+V+TV+Der+Der/Ana+N+Sg+Nom				
+24	10	9	мӧвпалана	7	7	мӧвпалана	Adv	мӧвпалана+Adv				
+24	11	10	спор	1	1	спор	N+Sg+Nom	спор+N+Sg+Nom				
+24	12	11	влияние	1	1	влияние	N+Sg+Nom	влияние+N+Sg+Nom				
+24	13	12	улын	3	1	ув	N+Relat+Sg+Ine	ув+N+Relat+Sg+Ine				
+24	13	12	улын	3	2	улын	Adv+Ine	улын+Adv+Ine				
+24	13	12	улын	3	3	улын	Po+Sg+Ine	улын+Po+Sg+Ine	correct			
+24	14	13	да	3	1	да	Adv+Parenthetic	да+Adv+Parenthetic				
+24	14	13	да	3	2	да	CC	да+CC	correct			
+24	14	13	да	3	3	да	CS	да+CS				
+24	15	14	тэрыбджыка	2	1	тэрыб	A+Comp+Der+Der/a	тэрыб+A+Comp+Der+Der/a	correct			
+24	15	14	тэрыбджыка	2	2	тэрыб	A+Comp+Sg+Prp	тэрыб+A+Comp+Sg+Prp				
+24	16	15	кутіс	1	1	кутны	V+TV+Ind+Prt1+Sg3	кутны+V+TV+Ind+Prt1+Sg3				
+24	17	16	восьлавны	2	1	восьлавны	V+IV+ConNeg+Pl3	восьлавны+V+IV+ConNeg+Pl3				
+24	17	16	восьлавны	2	2	восьлавны	V+IV+Inf	восьлавны+V+IV+Inf	correct			
+24	18	17	комната	1	1	комната	N+Sg+Nom	комната+N+Sg+Nom				
+24	19	18	кузя	8	1	Кузь	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Prp	Кузь+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Prp		SpaceAfter=No		
+24	19	18	кузя	8	2	кузь	A+Der+Der/a	кузь+A+Der+Der/a		SpaceAfter=No		
+24	19	18	кузя	8	3	кузь	A+Sg+Prp	кузь+A+Sg+Prp		SpaceAfter=No		
+24	19	18	кузя	8	4	кузь	N+Sg+Prp	кузь+N+Sg+Prp		SpaceAfter=No		
+24	19	18	кузя	8	5	кузя	A+Sg+Nom	кузя+A+Sg+Nom		SpaceAfter=No		
+24	19	18	кузя	8	6	кузя	Adv	кузя+Adv		SpaceAfter=No		
+24	19	18	кузя	8	7	кузя	N+Sg+Nom	кузя+N+Sg+Nom		SpaceAfter=No		
+24	19	18	кузя	8	8	кузя	Po	кузя+Po	correct	SpaceAfter=No		
+24	20		.	1	1	.	PUNCT	.+PUNCT				
+25	1		—	1	1	—	PUNCT	—+PUNCT			— А, — шуис Андрей, — тайӧ господин Корнишон.	“Ah, exclaimed Andrey,“ it is Monsieur Cornichon.
+25	2	1	А	4	1	а	Adv	а+Adv		SpaceAfter=No		
+25	2	1	А	4	2	а	CC	а+CC		SpaceAfter=No		
+25	2	1	А	4	3	а	Interj	а+Interj	correct	SpaceAfter=No		
+25	2	1	А	4	4	а	N+ABBR	а+N+ABBR		SpaceAfter=No		
+25	3		,	1	1	,	PUNCT	,+PUNCT				
+25	4		—	1	1	—	PUNCT	—+PUNCT				
+25	5	2	шуис	1	1	шуны	V+TV+Ind+Prt1+Sg3	шуны+V+TV+Ind+Prt1+Sg3				
+25	6	3	Андрей	4	1	Андрей	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom	Андрей+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+25	6	3	Андрей	4	2	Андрей	N+Prop+Sem/Mal+Sg+Nom	Андрей+N+Prop+Sem/Mal+Sg+Nom	correct	SpaceAfter=No		
+25	6	3	Андрей	4	3	Андрей	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom	Андрей+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+25	6	3	Андрей	4	4	Андрей	N+Prop+Sem/Sur+Sg+Nom	Андрей+N+Prop+Sem/Sur+Sg+Nom		SpaceAfter=No		
+25	7		,	1	1	,	PUNCT	,+PUNCT				
+25	8		—	1	1	—	PUNCT	—+PUNCT				
+25	9	4	тайӧ	1	1	тайӧ	Pron+Dem+Sg+Nom	тайӧ+Pron+Dem+Sg+Nom				
+25	10	5	господин	1	1	господин	N+Sg+Nom	господин+N+Sg+Nom				
+25	11	6	Корнишон	0					NO ANALYSIS	SpaceAfter=No		
+25	12		.	1	1	.	PUNCT	.+PUNCT				
+26	1	1	Женевецъяслӧн	0					NO ANALYSIS		Женевецъяслӧн найӧ семьяяскӧд радейтана тайӧ прогулка местаясыс ӧні вӧліны дзик тыртӧмӧсь.	This favourite holiday walk of the Genevan citizens and their families was now completely deserted.
+26	2	2	найӧ	1	1	сійӧ	Pron+Pers+Pl3+Nom	сійӧ+Pron+Pers+Pl3+Nom				
+26	3	3	семьяяскӧд	1	1	семья	N+Pl+Com	семья+N+Pl+Com				
+26	4	4	радейтана	5	1	радейтан	N+Sg+Prp	радейтан+N+Sg+Prp				
+26	4	4	радейтана	5	2	радейтана	A+Sg+Nom	радейтана+A+Sg+Nom	correct			
+26	4	4	радейтана	5	3	радейтны	V+TV+Der+Der/An+PrsPrc+N+Sg+Prp	радейтны+V+TV+Der+Der/An+PrsPrc+N+Sg+Prp				
+26	4	4	радейтана	5	4	радейтны	V+TV+Der+Der/Ana+Adv	радейтны+V+TV+Der+Der/Ana+Adv				
+26	4	4	радейтана	5	5	радейтны	V+TV+Der+Der/Ana+N+Sg+Nom	радейтны+V+TV+Der+Der/Ana+N+Sg+Nom				
+26	5	5	тайӧ	1	1	тайӧ	Pron+Dem+Sg+Nom	тайӧ+Pron+Dem+Sg+Nom				
+26	6	6	прогулка	1	1	прогулка	N+Sg+Nom	прогулка+N+Sg+Nom				
+26	7	7	местаясыс	1	1	места	N+Pl+Nom+PxSg3	места+N+Pl+Nom+PxSg3				
+26	8	8	ӧні	1	1	ӧні	Adv	ӧні+Adv				
+26	9	9	вӧліны	2	1	вӧвны	V+IV+Ind+Prt1+Err/Dial+Pl3	вӧвны+V+IV+Ind+Prt1+Err/Dial+Pl3				
+26	9	9	вӧліны	2	2	вӧвны	V+IV+Ind+Prt1+Pl3	вӧвны+V+IV+Ind+Prt1+Pl3	correct			
+26	10	10	дзик	1	1	дзик	Adv+Deg	дзик+Adv+Deg				
+26	11	11	тыртӧмӧсь	3	1	тыр	A+Sg+Abe+Cop+Pl	тыр+A+Sg+Abe+Cop+Pl		SpaceAfter=No		
+26	11	11	тыртӧмӧсь	3	2	тырны	V+IV+Der+Der/Abe+A+Cop+Pl	тырны+V+IV+Der+Der/Abe+A+Cop+Pl		SpaceAfter=No		
+26	11	11	тыртӧмӧсь	3	3	тыртӧм	A+Cop+Pl	тыртӧм+A+Cop+Pl	correct	SpaceAfter=No		
+26	12		.	1	1	.	PUNCT	.+PUNCT				
+27	1	1	Ты	1	1	ты	N+Sg+Nom	ты+N+Sg+Nom			Ты вӧлі лӧнь, сійӧ гыяслӧн ӧтсяма ритмическӧй сёлькйӧдлӧм гычӧдіс Андрейӧс, югыд образъяссӧ вӧтлытӧг, кодъяс жуисны сылӧн волнуйтчан юрвемын.	The lake was calm; and the gentle rhythmical plash of the waves lulled his senses, without driving away the glorious visions which thronged his excited brain.
+27	2	2	вӧлі	3	1	вӧвны	V+IV+Ind+Prt1+Err/Dial+Sg3	вӧвны+V+IV+Ind+Prt1+Err/Dial+Sg3				
+27	2	2	вӧлі	3	2	вӧвны	V+IV+Ind+Prt1+Sg1	вӧвны+V+IV+Ind+Prt1+Sg1				
+27	2	2	вӧлі	3	3	вӧвны	V+IV+Ind+Prt1+Sg3	вӧвны+V+IV+Ind+Prt1+Sg3	correct			
+27	3	3	лӧнь	3	1	лӧнь	A+Sg+Nom	лӧнь+A+Sg+Nom	correct	SpaceAfter=No		
+27	3	3	лӧнь	3	2	лӧньны	V+IV+ConNeg	лӧньны+V+IV+ConNeg		SpaceAfter=No		
+27	3	3	лӧнь	3	3	лӧньны	V+IV+Imprt+Sg2	лӧньны+V+IV+Imprt+Sg2		SpaceAfter=No		
+27	4		,	1	1	,	PUNCT	,+PUNCT				
+27	5	4	сійӧ	1	1	сійӧ	Pron+Pers+Sg3+Nom	сійӧ+Pron+Pers+Sg3+Nom				
+27	6	5	гыяслӧн	1	1	гы	N+Pl+Gen	гы+N+Pl+Gen				
+27	7	6	ӧтсяма	1	1	ӧтсяма	A+Sg+Nom	ӧтсяма+A+Sg+Nom				
+27	8	7	ритмическӧй	1	1	ритмическӧй	A+Sg+Nom	ритмическӧй+A+Sg+Nom				
+27	9	8	сёлькйӧдлӧм	0					NO ANALYSIS			
+27	10	9	гычӧдіс	1	1	гычӧдны	V+TV+Ind+Prt1+Sg3	гычӧдны+V+TV+Ind+Prt1+Sg3				
+27	11	10	Андрейӧс	8	1	Андрей	N+Prop+Sem/Mal+Sg+Acc	Андрей+N+Prop+Sem/Mal+Sg+Acc	correct	SpaceAfter=No		
+27	11	10	Андрейӧс	8	2	Андрей	N+Prop+Sem/Mal+Sg+Acc+PxSg1	Андрей+N+Prop+Sem/Mal+Sg+Acc+PxSg1		SpaceAfter=No		
+27	11	10	Андрейӧс	8	3	Андрей	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Acc	Андрей+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Acc		SpaceAfter=No		
+27	11	10	Андрейӧс	8	4	Андрей	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Acc+PxSg1	Андрей+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Acc+PxSg1		SpaceAfter=No		
+27	11	10	Андрейӧс	8	5	Андрей	N+Prop+Sem/Sur+Sg+Acc	Андрей+N+Prop+Sem/Sur+Sg+Acc		SpaceAfter=No		
+27	11	10	Андрейӧс	8	6	Андрей	N+Prop+Sem/Sur+Sg+Acc+PxSg1	Андрей+N+Prop+Sem/Sur+Sg+Acc+PxSg1		SpaceAfter=No		
+27	11	10	Андрейӧс	8	7	Андрей	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Acc	Андрей+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Acc		SpaceAfter=No		
+27	11	10	Андрейӧс	8	8	Андрей	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Acc+PxSg1	Андрей+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Acc+PxSg1		SpaceAfter=No		
+27	12		,	1	1	,	PUNCT	,+PUNCT				
+27	13	11	югыд	2	1	югыд	A+Sg+Nom	югыд+A+Sg+Nom	correct			
+27	13	11	югыд	2	2	югыд	N+Sg+Nom	югыд+N+Sg+Nom				
+27	14	12	образъяссӧ	2	1	образ	N+Pl+Acc+PxSg3	образ+N+Pl+Acc+PxSg3	correct			
+27	14	12	образъяссӧ	2	2	образ	N+Pl+Nom+Clt/soe	образ+N+Pl+Nom+Clt/soe				
+27	15	13	вӧтлытӧг	1	1	вӧтлыны	V+TV+VCar	вӧтлыны+V+TV+VCar		SpaceAfter=No		
+27	16		,	1	1	,	PUNCT	,+PUNCT				
+27	17	14	кодъяс	6	1	код	A+Pl+Nom	код+A+Pl+Nom				
+27	17	14	кодъяс	6	2	код	N+Pl+Nom	код+N+Pl+Nom				
+27	17	14	кодъяс	6	3	кодйыны	V+IV+Ind+Fut+Sg3	кодйыны+V+IV+Ind+Fut+Sg3				
+27	17	14	кодъяс	6	4	кодйыны	V+TV+Ind+Fut+Sg3	кодйыны+V+TV+Ind+Fut+Sg3				
+27	17	14	кодъяс	6	5	коді	Pron+Interr+Pl+Nom	коді+Pron+Interr+Pl+Nom				
+27	17	14	кодъяс	6	6	коді	Pron+Rel+Pl+Nom	коді+Pron+Rel+Pl+Nom	correct			
+27	18	15	жуисны	1	1	жуны	V+IV+Ind+Prt1+Pl3	жуны+V+IV+Ind+Prt1+Pl3				
+27	19	16	сылӧн	2	1	сыв	N+Sg+Ins	сыв+N+Sg+Ins				
+27	19	16	сылӧн	2	2	сійӧ	Pron+Pers+Sg3+Gen	сійӧ+Pron+Pers+Sg3+Gen	correct			
+27	20	17	волнуйтчан	4	1	волнуйтчыны	V+Refl+Der+Der/An+PrsPrc+N+Sg+Nom	волнуйтчыны+V+Refl+Der+Der/An+PrsPrc+N+Sg+Nom				
+27	20	17	волнуйтчан	4	2	волнуйтчыны	V+Refl+Der+Der/An+PrsPtc	волнуйтчыны+V+Refl+Der+Der/An+PrsPtc	correct			
+27	20	17	волнуйтчан	4	3	волнуйтчыны	V+Refl+Ind+Fut+Sg2	волнуйтчыны+V+Refl+Ind+Fut+Sg2				
+27	20	17	волнуйтчан	4	4	волнуйтчыны	V+Refl+Ind+Prs+Sg2	волнуйтчыны+V+Refl+Ind+Prs+Sg2				
+27	21	18	юрвемын	0					NO ANALYSIS	SpaceAfter=No		
+27	22		.	1	1	.	PUNCT	.+PUNCT				
+28	1	1	Кымынкӧ	3	1	кымынкӧ	Adv+Indef+Indef	кымынкӧ+Adv+Indef+Indef	correct		Кымынкӧ лун мысти сійӧ тасянь лоас уна сюрс верст сайын, рӧдинаас, дзик мӧд мирын, дзик мӧдпӧлӧс обстановкаын.	A few days hence he would be thousands of miles away in his own country, in another world, amid entirely new surroundings.
+28	1	1	Кымынкӧ	3	2	кымынкӧ	Adv+Indef+Qnt+Sg+Nom	кымынкӧ+Adv+Indef+Qnt+Sg+Nom				
+28	1	1	Кымынкӧ	3	3	кымынкӧ	Det+Indef+Der/kw	кымынкӧ+Det+Indef+Der/kw				
+28	2	2	лун	1	1	лун	N+Sg+Nom	лун+N+Sg+Nom				
+28	3	3	мысти	1	1	мысти	Po	мысти+Po				
+28	4	4	сійӧ	1	1	сійӧ	Pron+Pers+Sg3+Nom	сійӧ+Pron+Pers+Sg3+Nom				
+28	5	5	тасянь	4	1	та	N+Sg+Egr	та+N+Sg+Egr				
+28	5	5	тасянь	4	2	тайӧ	Pron+Dem+Sg+Egr	тайӧ+Pron+Dem+Sg+Egr	correct			
+28	5	5	тасянь	4	3	тасянь	Adv	тасянь+Adv				
+28	5	5	тасянь	4	4	тая	Pron+Dem+Sg+Egr+Err/Dial	тая+Pron+Dem+Sg+Egr+Err/Dial				
+28	6	6	лоас	1	1	лоны	V+IV+Ind+Fut+Sg3	лоны+V+IV+Ind+Fut+Sg3				
+28	7	7	уна	5	1	ун	N+Sg+Err/Orth-no-paragogic-m+Prp	ун+N+Sg+Err/Orth-no-paragogic-m+Prp				
+28	7	7	уна	5	2	ун	N+Sg+Prp	ун+N+Sg+Prp				
+28	7	7	уна	5	3	уна	Adv	уна+Adv				
+28	7	7	уна	5	4	уна	Adv+Qnt+Sg+Nom	уна+Adv+Qnt+Sg+Nom				
+28	7	7	уна	5	5	уна	Det+Sg+Nom	уна+Det+Sg+Nom	correct			
+28	8	8	сюрс	1	1	сюрс	Num+Card+Sg+Nom	сюрс+Num+Card+Sg+Nom				
+28	9	9	верст	1	1	верст	N+Sg+Nom	верст+N+Sg+Nom				
+28	10	10	сайын	3	1	сай	N+Relat+Sg+Ine	сай+N+Relat+Sg+Ine		SpaceAfter=No		
+28	10	10	сайын	3	2	сайын	Adv+Spat+Ine	сайын+Adv+Spat+Ine		SpaceAfter=No		
+28	10	10	сайын	3	3	сайын	Po+Sg+Ine	сайын+Po+Sg+Ine	correct	SpaceAfter=No		
+28	11		,	1	1	,	PUNCT	,+PUNCT				
+28	12	11	рӧдинаас	2	1	рӧдина	N+Sg+Ill+PxSg3+So/CP	рӧдина+N+Sg+Ill+PxSg3+So/CP		SpaceAfter=No		
+28	12	11	рӧдинаас	2	2	рӧдина	N+Sg+Ine+PxSg3+So/CP	рӧдина+N+Sg+Ine+PxSg3+So/CP	correct	SpaceAfter=No		
+28	13		,	1	1	,	PUNCT	,+PUNCT				
+28	14	12	дзик	1	1	дзик	Adv+Deg	дзик+Adv+Deg				
+28	15	13	мӧд	4	1	мӧд	A+Ord+Sg+Nom	мӧд+A+Ord+Sg+Nom	correct			
+28	15	13	мӧд	4	2	мӧд	Pron+Dem	мӧд+Pron+Dem				
+28	15	13	мӧд	4	3	мӧдны	V+IV+ConNeg	мӧдны+V+IV+ConNeg				
+28	15	13	мӧд	4	4	мӧдны	V+IV+Imprt+Sg2	мӧдны+V+IV+Imprt+Sg2				
+28	16	14	мирын	1	1	мир	N+Sg+Ine	мир+N+Sg+Ine		SpaceAfter=No		
+28	17		,	1	1	,	PUNCT	,+PUNCT				
+28	18	15	дзик	1	1	дзик	Adv+Deg	дзик+Adv+Deg				
+28	19	16	мӧдпӧлӧс	1	1	мӧдпӧлӧс	A+Sg+Nom	мӧдпӧлӧс+A+Sg+Nom				
+28	20	17	обстановкаын	1	1	обстановка	N+Sg+Ine	обстановка+N+Sg+Ine		SpaceAfter=No		
+28	21		.	1	1	.	PUNCT	.+PUNCT				
+29	1	1	Кымын	8	1	кым	N+Sg+Ine	кым+N+Sg+Ine			Кымын вежсьӧм сійӧ кадсяньыс, кор сійӧ эновтіс Петербург.	How great the changes since he had left St Petersburg!
+29	1	1	Кымын	8	2	кымын	Adv	кымын+Adv				
+29	1	1	Кымын	8	3	кымын	Adv+Qnt	кымын+Adv+Qnt				
+29	1	1	Кымын	8	4	кымын	Adv+Qnt+Sg+Nom	кымын+Adv+Qnt+Sg+Nom				
+29	1	1	Кымын	8	5	кымын	CS	кымын+CS				
+29	1	1	Кымын	8	6	кымын	Det+Interr	кымын+Det+Interr	correct			
+29	1	1	Кымын	8	7	кымын	Det+Rel	кымын+Det+Rel				
+29	1	1	Кымын	8	8	кымын	Po	кымын+Po				
+29	2	2	вежсьӧм	5	1	вежсьыны	V+IV+Der+Der/wm+Der/NomAct+N+Sg+Nom	вежсьыны+V+IV+Der+Der/wm+Der/NomAct+N+Sg+Nom				
+29	2	2	вежсьӧм	5	2	вежсьыны	V+IV+Der+Der/wm+PastPtc	вежсьыны+V+IV+Der+Der/wm+PastPtc				
+29	2	2	вежсьӧм	5	3	вежсьыны	V+Refl+Der+Der/wm+Der/NomAct+N+Sg+Nom	вежсьыны+V+Refl+Der+Der/wm+Der/NomAct+N+Sg+Nom				
+29	2	2	вежсьӧм	5	4	вежсьыны	V+Refl+Der+Der/wm+PastPtc	вежсьыны+V+Refl+Der+Der/wm+PastPtc				
+29	2	2	вежсьӧм	5	5	вежсьӧм	N+Sg+Nom	вежсьӧм+N+Sg+Nom	correct			
+29	3	3	сійӧ	1	1	сійӧ	Pron+Pers+Sg3+Nom	сійӧ+Pron+Pers+Sg3+Nom				
+29	4	4	кадсяньыс	2	1	кад	Hom1+N+Sg+Egr+PxSg3+So/CP	кад+Hom1+N+Sg+Egr+PxSg3+So/CP	correct	SpaceAfter=No		
+29	4	4	кадсяньыс	2	2	кад	Hom2+N+Sg+Egr+PxSg3+So/CP	кад+Hom2+N+Sg+Egr+PxSg3+So/CP		SpaceAfter=No		
+29	5		,	1	1	,	PUNCT	,+PUNCT				
+29	6	5	кор	7	1	кор	Adv+Rel	кор+Adv+Rel				
+29	6	5	кор	7	2	кор	CS	кор+CS	correct			
+29	6	5	кор	7	3	кор	N+Sg+Nom	кор+N+Sg+Nom				
+29	6	5	кор	7	4	корны	V+IV+ConNeg	корны+V+IV+ConNeg				
+29	6	5	кор	7	5	корны	V+IV+Imprt+Sg2	корны+V+IV+Imprt+Sg2				
+29	6	5	кор	7	6	корны	V+TV+ConNeg	корны+V+TV+ConNeg				
+29	6	5	кор	7	7	корны	V+TV+Imprt+Sg2	корны+V+TV+Imprt+Sg2				
+29	7	6	сійӧ	1	1	сійӧ	Pron+Pers+Sg3+Nom	сійӧ+Pron+Pers+Sg3+Nom				
+29	8	7	эновтіс	1	1	эновтны	V+TV+Ind+Prt1+Sg3	эновтны+V+TV+Ind+Prt1+Sg3				
+29	9	8	Петербург	2	1	Петербург	N+Prop+Sem/Plc+Sg+Err/Orth-downcased-prop+Nom	Петербург+N+Prop+Sem/Plc+Sg+Err/Orth-downcased-prop+Nom		SpaceAfter=No		
+29	9	8	Петербург	2	2	Петербург	N+Prop+Sem/Plc+Sg+Nom	Петербург+N+Prop+Sem/Plc+Sg+Nom	correct	SpaceAfter=No		
+29	10		.	1	1	.	PUNCT	.+PUNCT				
+30	1	1	Толькӧ	1	1	толькӧ	Adv+Parenthetic	толькӧ+Adv+Parenthetic			Толькӧ на пиысь кыкӧн ӧні вӧліны столицаын.	Only two of them were at that moment in the capital.
+30	2	2	на	2	1	на	Adv	на+Adv				
+30	2	2	на	2	2	сійӧ	Pron+Pers+Pl3+Cmpl	сійӧ+Pron+Pers+Pl3+Cmpl	correct			
+30	3	3	пиысь	3	1	пи	N+Sg+Ela	пи+N+Sg+Ela				
+30	3	3	пиысь	3	2	пи	Po+Sg+Ela	пи+Po+Sg+Ela				
+30	3	3	пиысь	3	3	пиысь	Po+Sg+Ela	пиысь+Po+Sg+Ela	correct			
+30	4	4	кыкӧн	3	1	кык	Num+Card+Sg+Ins	кык+Num+Card+Sg+Ins				
+30	4	4	кыкӧн	3	2	кык	Num+Distr+Sg+Nom	кык+Num+Distr+Sg+Nom				
+30	4	4	кыкӧн	3	3	кыкӧн	Pron+Coll+Sg+Nom	кыкӧн+Pron+Coll+Sg+Nom	correct			
+30	5	5	ӧні	1	1	ӧні	Adv	ӧні+Adv				
+30	6	6	вӧліны	2	1	вӧвны	V+IV+Ind+Prt1+Err/Dial+Pl3	вӧвны+V+IV+Ind+Prt1+Err/Dial+Pl3				
+30	6	6	вӧліны	2	2	вӧвны	V+IV+Ind+Prt1+Pl3	вӧвны+V+IV+Ind+Prt1+Pl3	correct			
+30	7	7	столицаын	1	1	столица	N+Sg+Ine	столица+N+Sg+Ine		SpaceAfter=No		
+30	8		.	1	1	.	PUNCT	.+PUNCT				
+31	1	1	Став	2	1	став	N+Sg+Nom	став+N+Sg+Nom			Став мукӧдъясыс вӧліны выль йӧз, кодъясӧс вербуйтӧмаӧсь сы ветліг коста.	All the rest were new people, recruited during the three years of his absence.
+31	1	1	Став	2	2	став	Pron+Sg+Nom	став+Pron+Sg+Nom	correct			
+31	2	2	мукӧдъясыс	2	1	мукӧд	Det+Ord+Pl+Nom+PxSg3	мукӧд+Det+Ord+Pl+Nom+PxSg3				
+31	2	2	мукӧдъясыс	2	2	мукӧд	Pron+Pl+Nom+PxSg3	мукӧд+Pron+Pl+Nom+PxSg3	correct			
+31	3	3	вӧліны	2	1	вӧвны	V+IV+Ind+Prt1+Err/Dial+Pl3	вӧвны+V+IV+Ind+Prt1+Err/Dial+Pl3				
+31	3	3	вӧліны	2	2	вӧвны	V+IV+Ind+Prt1+Pl3	вӧвны+V+IV+Ind+Prt1+Pl3	correct			
+31	4	4	выль	1	1	выль	A+Sg+Nom	выль+A+Sg+Nom				
+31	5	5	йӧз	1	1	йӧз	N+Sg+Nom	йӧз+N+Sg+Nom		SpaceAfter=No		
+31	6		,	1	1	,	PUNCT	,+PUNCT				
+31	7	6	кодъясӧс	6	1	код	A+Pl+Acc	код+A+Pl+Acc				
+31	7	6	кодъясӧс	6	2	код	A+Pl+Acc+PxSg1	код+A+Pl+Acc+PxSg1				
+31	7	6	кодъясӧс	6	3	код	N+Pl+Acc	код+N+Pl+Acc				
+31	7	6	кодъясӧс	6	4	код	N+Pl+Acc+PxSg1	код+N+Pl+Acc+PxSg1				
+31	7	6	кодъясӧс	6	5	коді	Pron+Interr+Pl+Acc	коді+Pron+Interr+Pl+Acc				
+31	7	6	кодъясӧс	6	6	коді	Pron+Rel+Pl+Acc	коді+Pron+Rel+Pl+Acc	correct			
+31	8	7	вербуйтӧмаӧсь	3	1	вербуйтны	V+TV+Der+Der/wm+Der/NomAct+N+Sg+Prp+Cop+Pl	вербуйтны+V+TV+Der+Der/wm+Der/NomAct+N+Sg+Prp+Cop+Pl				
+31	8	7	вербуйтӧмаӧсь	3	2	вербуйтны	V+TV+Ind+Prt2+Pl1	вербуйтны+V+TV+Ind+Prt2+Pl1				
+31	8	7	вербуйтӧмаӧсь	3	3	вербуйтны	V+TV+Ind+Prt2+Pl3	вербуйтны+V+TV+Ind+Prt2+Pl3	correct			
+31	9	8	сы	2	1	сійӧ	Pron+Dem	сійӧ+Pron+Dem				
+31	9	8	сы	2	2	сійӧ	Pron+Pers+Sg3+Cmpl	сійӧ+Pron+Pers+Sg3+Cmpl	correct			
+31	10	9	ветліг	1	1	ветлыны	V+IV+Der+Der/Ig+Ger	ветлыны+V+IV+Der+Der/Ig+Ger				
+31	11	10	коста	2	1	кост	N+Relat+Sg+Prp	кост+N+Relat+Sg+Prp		SpaceAfter=No		
+31	11	10	коста	2	2	коста	A+Sg+Nom	коста+A+Sg+Nom	correct	SpaceAfter=No		
+31	12		.	1	1	.	PUNCT	.+PUNCT				
+32	1	1	Скамьясӧ	4	1	Скамья	N+Prop+Sem/Plc+Sg+Acc+PxSg3	Скамья+N+Prop+Sem/Plc+Sg+Acc+PxSg3			Скамьясӧ оз позь вӧлі казявны ылысянь: кузь увъясыс нюкыльтчӧм бадьлӧн, код улын скамьяыс сулаліс, сайӧдісны сійӧс асланыс вуджӧрӧн.	The seat could not be seen from a distance : the long branches of a weeping willow under which it stood wrapped it in darkness.
+32	1	1	Скамьясӧ	4	2	Скамья	N+Prop+Sem/Plc+Sg+Nom+Clt/soe	Скамья+N+Prop+Sem/Plc+Sg+Nom+Clt/soe				
+32	1	1	Скамьясӧ	4	3	скамья	N+Sg+Acc+PxSg3	скамья+N+Sg+Acc+PxSg3	correct			
+32	1	1	Скамьясӧ	4	4	скамья	N+Sg+Nom+Clt/soe	скамья+N+Sg+Nom+Clt/soe				
+32	2	2	оз	3	1	оз	N+Sg+Nom	оз+N+Sg+Nom				
+32	2	2	оз	3	2	оз	V+Neg+Ind+Prs+Pl3	оз+V+Neg+Ind+Prs+Pl3				
+32	2	2	оз	3	3	оз	V+Neg+Ind+Prs+Sg3	оз+V+Neg+Ind+Prs+Sg3	correct			
+32	3	3	позь	2	1	позьны	V+IV+ConNeg	позьны+V+IV+ConNeg	correct			
+32	3	3	позь	2	2	позьны	V+IV+Imprt+Sg2	позьны+V+IV+Imprt+Sg2				
+32	4	4	вӧлі	3	1	вӧвны	V+IV+Ind+Prt1+Err/Dial+Sg3	вӧвны+V+IV+Ind+Prt1+Err/Dial+Sg3				
+32	4	4	вӧлі	3	2	вӧвны	V+IV+Ind+Prt1+Sg1	вӧвны+V+IV+Ind+Prt1+Sg1				
+32	4	4	вӧлі	3	3	вӧвны	V+IV+Ind+Prt1+Sg3	вӧвны+V+IV+Ind+Prt1+Sg3	correct			
+32	5	5	казявны	2	1	казявны	V+TV+ConNeg+Pl3	казявны+V+TV+ConNeg+Pl3				
+32	5	5	казявны	2	2	казявны	V+TV+Inf	казявны+V+TV+Inf	correct			
+32	6	6	ылысянь	1	1	ылысянь	Adv+Egr	ылысянь+Adv+Egr		SpaceAfter=No		
+32	7		:	1	1	:	PUNCT	:+PUNCT				
+32	8	7	кузь	3	1	Кузь	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom	Кузь+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom				
+32	8	7	кузь	3	2	кузь	A+Sg+Nom	кузь+A+Sg+Nom	correct			
+32	8	7	кузь	3	3	кузь	N+Sg+Nom	кузь+N+Sg+Nom				
+32	9	8	увъясыс	2	1	ув	N+Pl+Nom+PxSg3	ув+N+Pl+Nom+PxSg3	correct			
+32	9	8	увъясыс	2	2	ув	N+Relat+Pl+Nom+PxSg3	ув+N+Relat+Pl+Nom+PxSg3				
+32	10	9	нюкыльтчӧм	2	1	нюкыльтчыны	V+Refl+Der+Der/wm+Der/NomAct+N+Sg+Nom	нюкыльтчыны+V+Refl+Der+Der/wm+Der/NomAct+N+Sg+Nom				
+32	10	9	нюкыльтчӧм	2	2	нюкыльтчыны	V+Refl+Der+Der/wm+PastPtc	нюкыльтчыны+V+Refl+Der+Der/wm+PastPtc	correct			
+32	11	10	бадьлӧн	1	1	бадь	N+Sg+Gen	бадь+N+Sg+Gen		SpaceAfter=No		
+32	12		,	1	1	,	PUNCT	,+PUNCT				
+32	13	11	код	5	1	код	A+Sg+Nom	код+A+Sg+Nom				
+32	13	11	код	5	2	код	N+Sg+Nom	код+N+Sg+Nom				
+32	13	11	код	5	3	коді	Pron+Interr+Sg+Nom	коді+Pron+Interr+Sg+Nom				
+32	13	11	код	5	4	коді	Pron+Rel	коді+Pron+Rel	correct			
+32	13	11	код	5	5	коді	Pron+Rel+Sg+Nom	коді+Pron+Rel+Sg+Nom				
+32	14	12	улын	3	1	ув	N+Relat+Sg+Ine	ув+N+Relat+Sg+Ine				
+32	14	12	улын	3	2	улын	Adv+Ine	улын+Adv+Ine				
+32	14	12	улын	3	3	улын	Po+Sg+Ine	улын+Po+Sg+Ine	correct			
+32	15	13	скамьяыс	1	1	скамья	N+Sg+Nom+PxSg3	скамья+N+Sg+Nom+PxSg3				
+32	16	14	сулаліс	1	1	сулавны	V+IV+Ind+Prt1+Sg3	сулавны+V+IV+Ind+Prt1+Sg3		SpaceAfter=No		
+32	17		,	1	1	,	PUNCT	,+PUNCT				
+32	18	15	сайӧдісны	1	1	сайӧдны	V+TV+Ind+Prt1+Pl3	сайӧдны+V+TV+Ind+Prt1+Pl3				
+32	19	16	сійӧс	1	1	сійӧ	Pron+Pers+Sg3+Acc	сійӧ+Pron+Pers+Sg3+Acc				
+32	20	17	асланыс	2	1	Аслан	N+Prop+Sem/Ant+Sg+Err/Orth-downcased-prop+Nom+PxSg3	Аслан+N+Prop+Sem/Ant+Sg+Err/Orth-downcased-prop+Nom+PxSg3				
+32	20	17	асланыс	2	2	ас	Pron+Poss+Pl3	ас+Pron+Poss+Pl3	correct			
+32	21	18	вуджӧрӧн	1	1	вуджӧр	N+Sg+Ins	вуджӧр+N+Sg+Ins		SpaceAfter=No		
+32	22		.	1	1	.	PUNCT	.+PUNCT				
+33	1	1	Нюдз	2	1	нюдз	A+Sg+Nom	нюдз+A+Sg+Nom	correct		Нюдз увъяссӧ вештыштӧм бӧрын, Андрей пырис ас дорас кыскысь нюдзвиж свод улӧ да пуксис.	Pushing aside the yielding branches, Andrey penetrated within the alluring green vault and sat down.
+33	1	1	Нюдз	2	2	нюдз	Adv	нюдз+Adv				
+33	2	2	увъяссӧ	7	1	ув	N+Pl+Acc+PxSg3	ув+N+Pl+Acc+PxSg3	correct			
+33	2	2	увъяссӧ	7	2	ув	N+Pl+Nom+Clt/soe	ув+N+Pl+Nom+Clt/soe				
+33	2	2	увъяссӧ	7	3	ув	N+Relat+Pl+Acc+PxSg3	ув+N+Relat+Pl+Acc+PxSg3				
+33	2	2	увъяссӧ	7	4	ув	N+Relat+Pl+Nom+Clt/soe	ув+N+Relat+Pl+Nom+Clt/soe				
+33	2	2	увъяссӧ	7	5	ув	N+Sg+Ill+PxSg3+So/CP+Clt/soe	ув+N+Sg+Ill+PxSg3+So/CP+Clt/soe				
+33	2	2	увъяссӧ	7	6	ув	N+Sg+Ine+PxSg3+So/CP+Clt/soe	ув+N+Sg+Ine+PxSg3+So/CP+Clt/soe				
+33	2	2	увъяссӧ	7	7	увйыны	V+TV+Ind+Fut+Sg3+Clt/soe	увйыны+V+TV+Ind+Fut+Sg3+Clt/soe				
+33	3	3	вештыштӧм	3	1	вештыштны	V+TV+Der+Der/wm+Der/NomAct+N+Sg+Nom	вештыштны+V+TV+Der+Der/wm+Der/NomAct+N+Sg+Nom	correct			
+33	3	3	вештыштӧм	3	2	вештыштны	V+TV+Der+Der/wm+PastPtc	вештыштны+V+TV+Der+Der/wm+PastPtc				
+33	3	3	вештыштӧм	3	3	вештыштны	V+TV+Err/Dial+Der+Der/Abe+A+Sg+Nom	вештыштны+V+TV+Err/Dial+Der+Der/Abe+A+Sg+Nom				
+33	4	4	бӧрын	3	1	бӧр	N+Relat+Sg+Ine	бӧр+N+Relat+Sg+Ine		SpaceAfter=No		
+33	4	4	бӧрын	3	2	бӧрын	Adv+Ine	бӧрын+Adv+Ine		SpaceAfter=No		
+33	4	4	бӧрын	3	3	бӧрын	Po+Sg+Ine	бӧрын+Po+Sg+Ine	correct	SpaceAfter=No		
+33	5		,	1	1	,	PUNCT	,+PUNCT				
+33	6	5	Андрей	4	1	Андрей	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom	Андрей+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom				
+33	6	5	Андрей	4	2	Андрей	N+Prop+Sem/Mal+Sg+Nom	Андрей+N+Prop+Sem/Mal+Sg+Nom	correct			
+33	6	5	Андрей	4	3	Андрей	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom	Андрей+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom				
+33	6	5	Андрей	4	4	Андрей	N+Prop+Sem/Sur+Sg+Nom	Андрей+N+Prop+Sem/Sur+Sg+Nom				
+33	7	6	пырис	1	1	пырны	V+IV+Ind+Prt1+Sg3	пырны+V+IV+Ind+Prt1+Sg3				
+33	8	7	ас	1	1	ас	Pron+Det+Refl+Abs	ас+Pron+Det+Refl+Abs				
+33	9	8	дорас	5	1	дор	N+Relat+Sg+Ill+PxSg3+So/CP	дор+N+Relat+Sg+Ill+PxSg3+So/CP				
+33	9	8	дорас	5	2	дор	N+Relat+Sg+Ine+PxSg3+So/CP	дор+N+Relat+Sg+Ine+PxSg3+So/CP				
+33	9	8	дорас	5	3	дорны	V+TV+Ind+Fut+Sg3	дорны+V+TV+Ind+Fut+Sg3				
+33	9	8	дорас	5	4	дорын	Po+Sg+Ine+PxSg3	дорын+Po+Sg+Ine+PxSg3				
+33	9	8	дорас	5	5	дорӧ	Po+Sg+Ill+PxSg3	дорӧ+Po+Sg+Ill+PxSg3	correct			
+33	10	9	кыскысь	4	1	кыскыны	V+TV+Der+Der/NomAg+N+Sg+Nom	кыскыны+V+TV+Der+Der/NomAg+N+Sg+Nom				
+33	10	9	кыскысь	4	2	кыскыны	V+TV+Der+Der/ysj+ActPrsPtc	кыскыны+V+TV+Der+Der/ysj+ActPrsPtc	correct			
+33	10	9	кыскысь	4	3	кыскысьны	V+Refl+ConNeg	кыскысьны+V+Refl+ConNeg				
+33	10	9	кыскысь	4	4	кыскысьны	V+Refl+Imprt+Sg2	кыскысьны+V+Refl+Imprt+Sg2				
+33	11	10	нюдзвиж	1	1	нюдзвиж	A+Sg+Nom	нюдзвиж+A+Sg+Nom				
+33	12	11	свод	1	1	свод	N+Sg+Nom	свод+N+Sg+Nom				
+33	13	12	улӧ	5	1	ув	N+Relat+Err/Orth-l-retention+Sg+Nom+PxSg1	ув+N+Relat+Err/Orth-l-retention+Sg+Nom+PxSg1				
+33	13	12	улӧ	5	2	ув	N+Relat+Sg+Err/Orth-l-retention+Nom+PxSg1	ув+N+Relat+Sg+Err/Orth-l-retention+Nom+PxSg1				
+33	13	12	улӧ	5	3	ув	N+Relat+Sg+Ill	ув+N+Relat+Sg+Ill				
+33	13	12	улӧ	5	4	улӧ	Adv+Ill	улӧ+Adv+Ill				
+33	13	12	улӧ	5	5	улӧ	Po+Sg+Ill	улӧ+Po+Sg+Ill	correct			
+33	14	13	да	3	1	да	Adv+Parenthetic	да+Adv+Parenthetic				
+33	14	13	да	3	2	да	CC	да+CC	correct			
+33	14	13	да	3	3	да	CS	да+CS				
+33	15	14	пуксис	2	1	пукны	V+IV+Der/sjy+IV+Ind+Prt1+Sg3	пукны+V+IV+Der/sjy+IV+Ind+Prt1+Sg3		SpaceAfter=No		
+33	15	14	пуксис	2	2	пуксьыны	V+Refl+Ind+Prt1+Sg3	пуксьыны+V+Refl+Ind+Prt1+Sg3	correct	SpaceAfter=No		
+33	16		.	1	1	.	PUNCT	.+PUNCT				
+34	1	1	Андрей	4	1	Андрей	N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom	Андрей+N+Prop+Sem/Mal+Sg+Err/Orth-downcased-prop+Nom			Андрей муніс матӧджык площадка дорлань, медым бурджыка видзӧдлыны гӧгӧр, но иллюзияыс пыр жӧ воши.	Andrey drew near the edge of the little platform that he might see better, and the illusion was at once destroyed.
+34	1	1	Андрей	4	2	Андрей	N+Prop+Sem/Mal+Sg+Nom	Андрей+N+Prop+Sem/Mal+Sg+Nom	correct			
+34	1	1	Андрей	4	3	Андрей	N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom	Андрей+N+Prop+Sem/Sur+Sg+Err/Orth-downcased-prop+Nom				
+34	1	1	Андрей	4	4	Андрей	N+Prop+Sem/Sur+Sg+Nom	Андрей+N+Prop+Sem/Sur+Sg+Nom				
+34	2	2	муніс	1	1	мунны	V+IV+Ind+Prt1+Sg3	мунны+V+IV+Ind+Prt1+Sg3				
+34	3	3	матӧджык	2	1	мат	N+Sg+Ill+Comp	мат+N+Sg+Ill+Comp				
+34	3	3	матӧджык	2	2	матӧ	Adv+Ill+Comp	матӧ+Adv+Ill+Comp	correct			
+34	4	4	площадка	1	1	площадка	N+Sg+Nom	площадка+N+Sg+Nom				
+34	5	5	дорлань	2	1	дор	N+Relat+Sg+Apr	дор+N+Relat+Sg+Apr		SpaceAfter=No		
+34	5	5	дорлань	2	2	дорлань	Po+Sg+Apr	дорлань+Po+Sg+Apr	correct	SpaceAfter=No		
+34	6		,	1	1	,	PUNCT	,+PUNCT				
+34	7	6	медым	1	1	медым	CS	медым+CS				
+34	8	7	бурджыка	5	1	бур	A+Comp+Der+Der/a	бур+A+Comp+Der+Der/a				
+34	8	7	бурджыка	5	2	бур	A+Comp+Sg+Prp	бур+A+Comp+Sg+Prp				
+34	8	7	бурджыка	5	3	бурджык	A+Der+Der/a	бурджык+A+Der+Der/a				
+34	8	7	бурджыка	5	4	бурджык	A+Sg+Prp	бурджык+A+Sg+Prp				
+34	8	7	бурджыка	5	5	бурджыка	Adv	бурджыка+Adv	correct			
+34	9	8	видзӧдлыны	4	1	видзӧдлыны	V+TV+ConNeg+Pl3	видзӧдлыны+V+TV+ConNeg+Pl3				
+34	9	8	видзӧдлыны	4	2	видзӧдлыны	V+TV+Inf	видзӧдлыны+V+TV+Inf	correct			
+34	9	8	видзӧдлыны	4	3	видзӧдны	V+IV+Der/l+IV+ConNeg+Pl3	видзӧдны+V+IV+Der/l+IV+ConNeg+Pl3				
+34	9	8	видзӧдлыны	4	4	видзӧдны	V+IV+Der/l+IV+Inf	видзӧдны+V+IV+Der/l+IV+Inf				
+34	10	9	гӧгӧр	3	1	гӧгӧр	Adv	гӧгӧр+Adv	correct	SpaceAfter=No		
+34	10	9	гӧгӧр	3	2	гӧгӧр	N+Relat+Sg+Nom	гӧгӧр+N+Relat+Sg+Nom		SpaceAfter=No		
+34	10	9	гӧгӧр	3	3	гӧгӧр	Po+Sg+Nom	гӧгӧр+Po+Sg+Nom		SpaceAfter=No		
+34	11		,	1	1	,	PUNCT	,+PUNCT				
+34	12	10	но	3	1	но	Adv	но+Adv				
+34	12	10	но	3	2	но	CC	но+CC	correct			
+34	12	10	но	3	3	но	Interj	но+Interj				
+34	13	11	иллюзияыс	1	1	иллюзия	N+Sg+Nom+PxSg3	иллюзия+N+Sg+Nom+PxSg3				
+34	14	12	пыр	4	1	пыр	Adv	пыр+Adv	correct			
+34	14	12	пыр	4	2	пыр	Po	пыр+Po				
+34	14	12	пыр	4	3	пырны	V+IV+ConNeg	пырны+V+IV+ConNeg				
+34	14	12	пыр	4	4	пырны	V+IV+Imprt+Sg2	пырны+V+IV+Imprt+Sg2				
+34	15	13	жӧ	1	1	жӧ	Adv+Parenthetic	жӧ+Adv+Parenthetic				
+34	16	14	воши	2	1	вошны	V+IV+Ind+Prt1+Err/Dial+Sg3	вошны+V+IV+Ind+Prt1+Err/Dial+Sg3	correct	SpaceAfter=No		
+34	16	14	воши	2	2	вошны	V+IV+Ind+Prt1+Sg1	вошны+V+IV+Ind+Prt1+Sg1		SpaceAfter=No		
+34	17		.	1	1	.	PUNCT	.+PUNCT				
+35	1	1	Активнӧй	1	1	активнӧй	A+Sg+Nom	активнӧй+A+Sg+Nom			Активнӧй олӧмысь шыбытӧм морт, сылы лоӧ вӧлі видзӧдны кияссӧ лэдзӧмӧн, — мый вылӧ?	Thrown out of active life himself, he had only to look with folded hands— upon what?
+35	2	2	олӧмысь	3	1	Олӧм	N+Prop+Sem/Plc+Sg+Err/Orth-downcased-prop+Ela	Олӧм+N+Prop+Sem/Plc+Sg+Err/Orth-downcased-prop+Ela				
+35	2	2	олӧмысь	3	2	овны	V+IV+Der+Der/wm+Der/NomAct+N+Sg+Ela	овны+V+IV+Der+Der/wm+Der/NomAct+N+Sg+Ela				
+35	2	2	олӧмысь	3	3	олӧм	N+Sg+Ela	олӧм+N+Sg+Ela	correct			
+35	3	3	шыбытӧм	2	1	шыбытны	V+Err/Dial+IV+Der+Der/wm+Der/NomAct+N+Sg+Nom	шыбытны+V+Err/Dial+IV+Der+Der/wm+Der/NomAct+N+Sg+Nom				
+35	3	3	шыбытӧм	2	2	шыбытны	V+Err/Dial+IV+Der+Der/wm+PastPtc	шыбытны+V+Err/Dial+IV+Der+Der/wm+PastPtc	correct			
+35	4	4	морт	1	1	морт	N+Sg+Nom	морт+N+Sg+Nom		SpaceAfter=No		
+35	5		,	1	1	,	PUNCT	,+PUNCT				
+35	6	5	сылы	1	1	сійӧ	Pron+Pers+Sg3+Dat	сійӧ+Pron+Pers+Sg3+Dat				
+35	7	6	лоӧ	1	1	лоны	V+IV+Ind+Prs+Sg3	лоны+V+IV+Ind+Prs+Sg3				
+35	8	7	вӧлі	3	1	вӧвны	V+IV+Ind+Prt1+Err/Dial+Sg3	вӧвны+V+IV+Ind+Prt1+Err/Dial+Sg3				
+35	8	7	вӧлі	3	2	вӧвны	V+IV+Ind+Prt1+Sg1	вӧвны+V+IV+Ind+Prt1+Sg1				
+35	8	7	вӧлі	3	3	вӧвны	V+IV+Ind+Prt1+Sg3	вӧвны+V+IV+Ind+Prt1+Sg3	correct			
+35	9	8	видзӧдны	4	1	видзӧдны	V+IV+ConNeg+Pl3	видзӧдны+V+IV+ConNeg+Pl3				
+35	9	8	видзӧдны	4	2	видзӧдны	V+IV+Inf	видзӧдны+V+IV+Inf	correct			
+35	9	8	видзӧдны	4	3	видзӧдны	V+TV+ConNeg+Pl3	видзӧдны+V+TV+ConNeg+Pl3				
+35	9	8	видзӧдны	4	4	видзӧдны	V+TV+Inf	видзӧдны+V+TV+Inf				
+35	10	9	кияссӧ	2	1	ки	N+Pl+Acc+PxSg3	ки+N+Pl+Acc+PxSg3	correct			
+35	10	9	кияссӧ	2	2	ки	N+Pl+Nom+Clt/soe	ки+N+Pl+Nom+Clt/soe				
+35	11	10	лэдзӧмӧн	2	1	лэдзны	V+TV+Der+Der/wm+Der/NomAct+N+Sg+Ins	лэдзны+V+TV+Der+Der/wm+Der/NomAct+N+Sg+Ins	correct	SpaceAfter=No		
+35	11	10	лэдзӧмӧн	2	2	лэдзӧм	N+Sg+Ins	лэдзӧм+N+Sg+Ins		SpaceAfter=No		
+35	12		,	1	1	,	PUNCT	,+PUNCT				
+35	13		—	1	1	—	PUNCT	—+PUNCT				
+35	14	11	мый	2	1	мый	CS	мый+CS				
+35	14	11	мый	2	2	мый	Pron+Interr+Sg+Nom	мый+Pron+Interr+Sg+Nom	correct			
+35	15	12	вылӧ	6	1	выв	N+Relat+Err/Orth-l-retention+Sg+Nom+PxSg1	выв+N+Relat+Err/Orth-l-retention+Sg+Nom+PxSg1		SpaceAfter=No		
+35	15	12	вылӧ	6	2	выв	N+Relat+Sg+Err/Orth-l-retention+Nom+PxSg1	выв+N+Relat+Sg+Err/Orth-l-retention+Nom+PxSg1		SpaceAfter=No		
+35	15	12	вылӧ	6	3	выв	N+Relat+Sg+Ill	выв+N+Relat+Sg+Ill		SpaceAfter=No		
+35	15	12	вылӧ	6	4	вывны	V+IV+Ind+Prs+Sg3	вывны+V+IV+Ind+Prs+Sg3		SpaceAfter=No		
+35	15	12	вылӧ	6	5	вылӧ	Adv+Ill	вылӧ+Adv+Ill		SpaceAfter=No		
+35	15	12	вылӧ	6	6	вылӧ	Po+Sg+Ill	вылӧ+Po+Sg+Ill	correct	SpaceAfter=No		
+35	16		?	1	1	?	PUNCT	?+PUNCT				
